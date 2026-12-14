@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_002_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Water deeply, then wait until the soil is completely dry before watering again. In winter, water about once a month."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 40, "output_tokens": 27 }
+}
