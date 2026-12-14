@@ -22,6 +22,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | #   | Recipe                                        | Shows                            |
 | --- | --------------------------------------------- | -------------------------------- |
 | 001 | [First message](./recipes/001-first-message/) | One call, one answer, `textOf()` |
+| 002 | [System prompt](./recipes/002-system-prompt/) | Set role and tone with `system`  |
 
 ## Layout
 
