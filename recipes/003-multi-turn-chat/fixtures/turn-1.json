@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_003_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Nice to meet you, Ada! TypeScript is a great choice; start with types on function parameters."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 31, "output_tokens": 24 }
+}
