@@ -1,0 +1,55 @@
+# claude-agent-recipes
+
+Small, runnable, tested recipes for building with Claude (TypeScript). Each recipe is one folder
+under `recipes/`. A Claude agent adds recipes on a schedule; @aibarista owns and reviews the repo.
+
+## Commands
+
+- `pnpm install`: install (versions are pinned exactly in `package.json`; there is no lockfile)
+- `pnpm lint`: Prettier check (`pnpm format` fixes it)
+- `pnpm typecheck`: TypeScript, strict
+- `pnpm test`: Vitest, all recipes
+- `pnpm test recipes/<folder>`: one recipe
+
+All three of lint, typecheck and test must pass before you open a PR. CI runs the same three
+plus commitlint, and `main` only accepts PRs with green CI.
+
+## Recipe layout
+
+```
+recipes/NNN-short-slug/
+├── README.md      # title "# NNN · Name", then: What it shows, Run it, Test it
+├── index.ts       # exported function(s) that take a MessagesClient as the first argument
+├── index.test.ts  # tests with fakeClient + fixtures, never the real API
+└── fixtures/      # saved responses (*.json) in the real Messages API response shape
+```
+
+- Numbers are 3 digits, the next free number in order. Slugs are short and lowercase.
+- Recipes import only from `../../shared/` and npm packages, never from another recipe.
+- Use `MODEL` from `shared/client.ts`; do not hard-code model names in recipes.
+- Fixtures are hand-written to match the API response shape. Give them ids like
+  `msg_fixture_<NNN>_<n>` and keep them minimal.
+- Tests check behaviour: what the recipe sends (`client.requests`) and what it returns.
+- Keep each recipe 50–150 lines of code. One idea per recipe.
+- Add the recipe to the table in the root `README.md` in the same PR.
+
+## Git and PRs
+
+- Never commit to `main`. One issue = one branch = one PR.
+- Branch: `recipe/<issue>-<slug>` for recipes, `fix/<issue>-<slug>`, `docs/<issue>-<slug>`,
+  `chore/<issue>-<slug>` for the rest.
+- Conventional Commits, scope from: `recipes`, `shared`, `ci`, `docs`, `deps`, `repo`.
+  Lowercase imperative summary, no period. Example: `feat(recipes): add tool use weather recipe`.
+- 2–3 commits per PR, split by meaning (code, tests, docs). Every commit ends with:
+  `Co-Authored-By: Claude <noreply@anthropic.com>`
+- PR title = the main commit header. PR body follows `.github/pull_request_template.md` and
+  says `Closes #<issue>`.
+- Squash merge only, after CI is green.
+
+## Do not
+
+- Call the real API in tests, or commit API keys or `.env` files.
+- Change `shared/` inside a recipe PR. Shared changes get their own issue and PR.
+- Edit or delete other recipes unless the issue asks for it.
+- Add dependencies without a reason written in the PR body. Pin exact versions (no `^` or `~`).
+- Commit a lockfile (`pnpm-lock.yaml` is ignored on purpose).

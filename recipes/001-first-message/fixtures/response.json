@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_001_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "The capital of France is Paris." }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 16, "output_tokens": 9 }
+}

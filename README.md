@@ -1,0 +1,35 @@
+# Claude Agent Recipes
+
+Small, runnable, tested recipes for building with Claude in TypeScript: tool use, structured
+output, RAG, agents, MCP, prompt caching and evals. One idea per recipe, 50–150 lines each.
+
+> **How this repo is built:** recipes are written by a Claude agent on a daily schedule, following
+> the rules in [`CLAUDE.md`](./CLAUDE.md). Every change goes through a pull request with CI, and
+> the repo is owned and reviewed by [@aibarista](https://github.com/aibarista).
+
+## Quick start
+
+```bash
+pnpm install
+pnpm test                                    # all recipes, offline
+ANTHROPIC_API_KEY=sk-... npx tsx recipes/001-first-message/index.ts   # live call
+```
+
+Tests use saved responses in each recipe's `fixtures/` folder, so they run without an API key.
+
+## Recipes
+
+| #   | Recipe                                        | Shows                            |
+| --- | --------------------------------------------- | -------------------------------- |
+| 001 | [First message](./recipes/001-first-message/) | One call, one answer, `textOf()` |
+
+## Layout
+
+```
+recipes/NNN-slug/   one recipe: README, index.ts, index.test.ts, fixtures/
+shared/             client factory, fake client for tests
+```
+
+## License
+
+MIT
