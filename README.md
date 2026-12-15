@@ -25,6 +25,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 002 | [System prompt](./recipes/002-system-prompt/)                        | Set role and tone with `system`  |
 | 003 | [Multi-turn chat](./recipes/003-multi-turn-chat/)                    | Keep history across turns        |
 | 004 | [Handle max_tokens truncation](./recipes/004-max-tokens-truncation/) | Continue a cut-off answer        |
+| 005 | [Token usage and cost](./recipes/005-token-usage-cost/)              | Price a response from `usage`    |
 
 ## Layout
 
