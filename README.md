@@ -19,11 +19,12 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 
 ## Recipes
 
-| #   | Recipe                                            | Shows                            |
-| --- | ------------------------------------------------- | -------------------------------- |
-| 001 | [First message](./recipes/001-first-message/)     | One call, one answer, `textOf()` |
-| 002 | [System prompt](./recipes/002-system-prompt/)     | Set role and tone with `system`  |
-| 003 | [Multi-turn chat](./recipes/003-multi-turn-chat/) | Keep history across turns        |
+| #   | Recipe                                                               | Shows                            |
+| --- | -------------------------------------------------------------------- | -------------------------------- |
+| 001 | [First message](./recipes/001-first-message/)                        | One call, one answer, `textOf()` |
+| 002 | [System prompt](./recipes/002-system-prompt/)                        | Set role and tone with `system`  |
+| 003 | [Multi-turn chat](./recipes/003-multi-turn-chat/)                    | Keep history across turns        |
+| 004 | [Handle max_tokens truncation](./recipes/004-max-tokens-truncation/) | Continue a cut-off answer        |
 
 ## Layout
 
