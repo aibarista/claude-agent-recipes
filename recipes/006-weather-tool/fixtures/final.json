@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_006_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Yes, take an umbrella: it is 3°C with light rain in Oslo right now."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 505, "output_tokens": 22 }
+}
