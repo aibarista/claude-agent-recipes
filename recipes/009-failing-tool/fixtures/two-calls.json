@@ -1,0 +1,25 @@
+{
+  "id": "msg_fixture_009_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_009_1",
+      "name": "get_delivery_date",
+      "input": { "order_id": "A-100" },
+      "caller": { "type": "direct" }
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_009_2",
+      "name": "get_delivery_date",
+      "input": { "order_id": "A-200" },
+      "caller": { "type": "direct" }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 418, "output_tokens": 104 }
+}
