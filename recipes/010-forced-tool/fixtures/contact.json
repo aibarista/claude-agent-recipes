@@ -1,0 +1,27 @@
+{
+  "id": "msg_fixture_010_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-5-5",
+  "content": [
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_010_1",
+      "name": "save_contact",
+      "input": {
+        "name": "Priya Raman",
+        "email": "priya@fernhill.example",
+        "company": "Fernhill Logistics"
+      },
+      "caller": {
+        "type": "direct"
+      }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 512,
+    "output_tokens": 74
+  }
+}

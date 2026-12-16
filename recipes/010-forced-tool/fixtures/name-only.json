@@ -1,0 +1,27 @@
+{
+  "id": "msg_fixture_010_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-5-5",
+  "content": [
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_010_2",
+      "name": "save_contact",
+      "input": {
+        "name": "Tomas",
+        "email": null,
+        "company": null
+      },
+      "caller": {
+        "type": "direct"
+      }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 489,
+    "output_tokens": 58
+  }
+}
