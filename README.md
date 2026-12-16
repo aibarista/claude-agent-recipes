@@ -30,6 +30,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 007 | [Calculator tool](./recipes/007-calculator-tool/)                    | Validate tool input, `is_error`  |
 | 008 | [Several tools](./recipes/008-several-tools/)                        | Route calls to the right tool    |
 | 009 | [Failing tool](./recipes/009-failing-tool/)                          | Send a thrown error to Claude    |
+| 010 | [Forced tool](./recipes/010-forced-tool/)                            | Get structured data from a tool  |
 
 ## Layout
 
