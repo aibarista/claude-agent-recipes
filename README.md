@@ -27,6 +27,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 004 | [Handle max_tokens truncation](./recipes/004-max-tokens-truncation/) | Continue a cut-off answer        |
 | 005 | [Token usage and cost](./recipes/005-token-usage-cost/)              | Price a response from `usage`    |
 | 006 | [Weather tool](./recipes/006-weather-tool/)                          | Run a tool and return its result |
+| 007 | [Calculator tool](./recipes/007-calculator-tool/)                    | Validate tool input, `is_error`  |
 
 ## Layout
 
