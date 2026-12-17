@@ -33,6 +33,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 010 | [Forced tool](./recipes/010-forced-tool/)                            | Get structured data from a tool  |
 | 011 | [Invoice JSON](./recipes/011-invoice-json/)                          | Check JSON with a small guard    |
 | 012 | [Ticket classifier](./recipes/012-ticket-classifier/)                | Reject labels outside a list     |
+| 013 | [Chunk documents](./recipes/013-chunk-documents/)                    | Split text for RAG, with overlap |
 
 ## Layout
 
