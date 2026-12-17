@@ -34,6 +34,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 011 | [Invoice JSON](./recipes/011-invoice-json/)                          | Check JSON with a small guard    |
 | 012 | [Ticket classifier](./recipes/012-ticket-classifier/)                | Reject labels outside a list     |
 | 013 | [Chunk documents](./recipes/013-chunk-documents/)                    | Split text for RAG, with overlap |
+| 014 | [Keyword retrieval](./recipes/014-keyword-retrieval/)                | Answer from the best 3 chunks    |
 
 ## Layout
 
