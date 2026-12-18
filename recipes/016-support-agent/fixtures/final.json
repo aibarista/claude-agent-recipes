@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_016_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Your ceramic pour-over set (order A-1001) was delivered on 10 December 2026, so it is within the 30-day return window. If it is unused, send it back and you will get the full 48.00 EUR. The refund goes to your original payment method within 5 business days after the return arrives."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 812, "output_tokens": 74 }
+}

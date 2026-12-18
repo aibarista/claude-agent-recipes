@@ -36,6 +36,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 013 | [Chunk documents](./recipes/013-chunk-documents/)                    | Split text for RAG, with overlap |
 | 014 | [Keyword retrieval](./recipes/014-keyword-retrieval/)                | Answer from the best 3 chunks    |
 | 015 | [Answer with citations](./recipes/015-answer-citations/)             | Cite sources as `[2]`, check ids |
+| 016 | [Support agent](./recipes/016-support-agent/)                        | Two tools, a prompt, a turn cap  |
 
 ## Layout
 
