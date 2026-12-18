@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_017_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "Lunch is from 12 to 1." }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 61,
+    "cache_creation_input_tokens": null,
+    "cache_read_input_tokens": null,
+    "output_tokens": 9
+  }
+}
