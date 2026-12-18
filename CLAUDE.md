@@ -1,7 +1,7 @@
 # claude-agent-recipes
 
 Small, runnable, tested recipes for building with Claude (TypeScript). Each recipe is one folder
-under `recipes/`. A Claude agent adds recipes on a schedule; @aibarista owns and reviews the repo.
+under `recipes/`.
 
 ## Commands
 
@@ -40,8 +40,7 @@ recipes/NNN-short-slug/
   `chore/<issue>-<slug>` for the rest.
 - Conventional Commits, scope from: `recipes`, `shared`, `ci`, `docs`, `deps`, `repo`.
   Lowercase imperative summary, no period. Example: `feat(recipes): add tool use weather recipe`.
-- 2–3 commits per PR, split by meaning (code, tests, docs). Every commit ends with:
-  `Co-Authored-By: Claude <noreply@anthropic.com>`
+- 2–3 commits per PR, split by meaning (code, tests, docs).
 - PR title = the main commit header. PR body follows `.github/pull_request_template.md` and
   says `Closes #<issue>`.
 - Squash merge only, after CI is green.

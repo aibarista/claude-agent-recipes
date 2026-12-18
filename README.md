@@ -3,10 +3,6 @@
 Small, runnable, tested recipes for building with Claude in TypeScript: tool use, structured
 output, RAG, agents, MCP, prompt caching and evals. One idea per recipe, 50–150 lines each.
 
-> **How this repo is built:** recipes are written by a Claude agent on a daily schedule, following
-> the rules in [`CLAUDE.md`](./CLAUDE.md). Every change goes through a pull request with CI, and
-> the repo is owned and reviewed by [@aibarista](https://github.com/aibarista).
-
 ## Quick start
 
 ```bash
@@ -45,6 +41,11 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 recipes/NNN-slug/   one recipe: README, index.ts, index.test.ts, fixtures/
 shared/             client factory, fake client for tests
 ```
+
+## Contributing
+
+Commands, recipe layout and Git conventions are in [`CLAUDE.md`](./CLAUDE.md). Every change goes
+through a pull request, and CI runs lint, typecheck and tests.
 
 ## License
 
