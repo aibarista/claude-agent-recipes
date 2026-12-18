@@ -37,6 +37,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 014 | [Keyword retrieval](./recipes/014-keyword-retrieval/)                | Answer from the best 3 chunks    |
 | 015 | [Answer with citations](./recipes/015-answer-citations/)             | Cite sources as `[2]`, check ids |
 | 016 | [Support agent](./recipes/016-support-agent/)                        | Two tools, a prompt, a turn cap  |
+| 017 | [Prompt caching](./recipes/017-prompt-caching/)                      | Cache a long system prompt       |
 
 ## Layout
 
