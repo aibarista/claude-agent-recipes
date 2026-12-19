@@ -25,3 +25,10 @@ export function textOf(message: Anthropic.Message): string {
     .map((block) => block.text)
     .join("");
 }
+
+/** The tool_use blocks of a response, in the order Claude sent them. */
+export function toolUseBlocks(message: Anthropic.Message): Anthropic.ToolUseBlock[] {
+  return message.content.filter(
+    (block): block is Anthropic.ToolUseBlock => block.type === "tool_use",
+  );
+}
