@@ -36,6 +36,32 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 017 | [Prompt caching](./recipes/017-prompt-caching/)                      | Cache a long system prompt       |
 | 018 | [Eval harness](./recipes/018-eval-harness/)                          | Score cases, list each failure   |
 
+## How tests work
+
+Every recipe exports functions that take a `MessagesClient` as their first argument. The real
+client comes from `createClient()` in `shared/client.ts`; tests pass a fake one instead.
+
+- **Fixtures.** Each recipe's `fixtures/` folder holds saved responses as JSON, hand-written in the
+  real Messages API response shape (`id`, `type`, `role`, `model`, `content`, `stop_reason`,
+  `usage`). Ids look like `msg_fixture_<NNN>_<n>`. `loadFixture()` reads one file into an
+  `Anthropic.Message`.
+- **`fakeClient`.** `fakeClient([first, second])` in `shared/fake-client.ts` returns the saved
+  responses in order, one per `messages.create` call, and records every request in
+  `client.requests`. If the recipe makes more calls than there are responses, it throws, so an
+  extra round trip shows up as a failing test.
+- **What a test checks.** Tests look at behaviour: what the recipe sent (`client.requests[0]`, its
+  `messages`, `tools`, `system`) and what it returned. A multi-step recipe, like a tool loop, gets
+  one fixture per step.
+- **Why never the real API.** Tests run offline in seconds, cost nothing, need no API key in CI,
+  and give the same result every time. A live answer changes from run to run, so a test against it
+  would fail for reasons that have nothing to do with the code.
+
+```ts
+const client = fakeClient([loadFixture(new URL("./fixtures/response.json", import.meta.url))]);
+expect(await ask(client, "What is the capital of France?")).toBe("The capital of France is Paris.");
+expect(client.requests[0]?.messages).toHaveLength(1);
+```
+
 ## Layout
 
 ```
