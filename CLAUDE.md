@@ -31,7 +31,8 @@ recipes/NNN-short-slug/
   `msg_fixture_<NNN>_<n>` and keep them minimal.
 - Tests check behaviour: what the recipe sends (`client.requests`) and what it returns.
 - Keep each recipe 50–150 lines of code. One idea per recipe.
-- Add the recipe to the table in the root `README.md` in the same PR.
+- Add the recipe to the table in the root `README.md` in the same PR. `pnpm test` fails
+  (`shared/readme-index.test.ts`) when a recipe folder is missing from the table.
 
 ## Git and PRs
 

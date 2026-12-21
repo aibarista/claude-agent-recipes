@@ -40,7 +40,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 
 ```
 recipes/NNN-slug/   one recipe: README, index.ts, index.test.ts, fixtures/
-shared/             client factory, fake client for tests
+shared/             client factory, fake client for tests, README table check
 ```
 
 ## Contributing
