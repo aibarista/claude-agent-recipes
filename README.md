@@ -62,6 +62,22 @@ expect(await ask(client, "What is the capital of France?")).toBe("The capital of
 expect(client.requests[0]?.messages).toHaveLength(1);
 ```
 
+### Run one recipe live
+
+Tests never need a key. To see a recipe talk to the real API, run its `index.ts` directly:
+
+```bash
+ANTHROPIC_API_KEY=sk-... npx tsx recipes/006-weather-tool/index.ts
+CLAUDE_MODEL=<model-id> ANTHROPIC_API_KEY=sk-... npx tsx recipes/006-weather-tool/index.ts
+```
+
+Each `index.ts` ends with a small block that runs only when the file is started directly, builds a
+real client with `createClient()` and prints the result. `CLAUDE_MODEL` overrides the default
+`MODEL` from `shared/client.ts`. Live answers differ from the fixtures, which is expected; to
+update a fixture after a live run, copy the parts the test needs and keep the file minimal.
+
+To run only one recipe's tests: `pnpm test recipes/<folder>`.
+
 ## Layout
 
 ```
