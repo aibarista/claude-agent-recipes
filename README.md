@@ -76,7 +76,10 @@ CLAUDE_MODEL=<model-id> ANTHROPIC_API_KEY=sk-... npx tsx recipes/006-weather-too
 ```
 
 Each `index.ts` ends with a small block that runs only when the file is started directly, builds a
-real client with `createClient()` and prints the result. `CLAUDE_MODEL` overrides the default
+real client with `createClient()` and prints the result. To tell whether the file was started
+directly, use `isMain(import.meta.url)` from `shared/is-main.ts`: it also works when the folder
+path has a space or a non-ASCII character, where comparing `import.meta.url` with
+`` `file://${process.argv[1]}` `` is silently false. `CLAUDE_MODEL` overrides the default
 `MODEL` from `shared/client.ts`. Live answers differ from the fixtures, which is expected; to
 update a fixture after a live run, copy the parts the test needs and keep the file minimal.
 
@@ -86,7 +89,7 @@ To run only one recipe's tests: `pnpm test recipes/<folder>`.
 
 ```
 recipes/NNN-slug/   one recipe: README, index.ts, index.test.ts, fixtures/
-shared/             client factory, fake client for tests, README table check
+shared/             client factory, fake client for tests, isMain(), README table check
 ```
 
 ## Contributing
