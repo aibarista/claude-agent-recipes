@@ -48,7 +48,10 @@ client comes from `createClient()` in `shared/client.ts`; tests pass a fake one 
 - **`fakeClient`.** `fakeClient([first, second])` in `shared/fake-client.ts` returns the saved
   responses in order, one per `messages.create` call, and records every request in
   `client.requests`. If the recipe makes more calls than there are responses, it throws, so an
-  extra round trip shows up as a failing test.
+  extra round trip shows up as a failing test. Put an `Error` in the list
+  (`fakeClient([new Error("529 overloaded"), response])`) to make that call fail: the request is
+  still recorded, and the call rejects with that same error. Recipes about retries and API errors
+  use this.
 - **What a test checks.** Tests look at behaviour: what the recipe sent (`client.requests[0]`, its
   `messages`, `tools`, `system`) and what it returned. A multi-step recipe, like a tool loop, gets
   one fixture per step.
