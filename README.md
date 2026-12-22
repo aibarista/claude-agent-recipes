@@ -35,6 +35,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 016 | [Support agent](./recipes/016-support-agent/)                        | Two tools, a prompt, a turn cap  |
 | 017 | [Prompt caching](./recipes/017-prompt-caching/)                      | Cache a long system prompt       |
 | 018 | [Eval harness](./recipes/018-eval-harness/)                          | Score cases, list each failure   |
+| 019 | [Ask questions about a PDF](./recipes/019-pdf-questions/)            | Send a PDF as a `document` block |
 
 ## How tests work
 
