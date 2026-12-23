@@ -39,6 +39,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 020 | [Retry with backoff](./recipes/020-retry-backoff/)                   | Retry 429/529, not 400           |
 | 021 | [Write alt text for an image](./recipes/021-image-alt-text/)         | Image type from its first bytes  |
 | 022 | [Grade an answer](./recipes/022-grade-answer/)                       | Pass or fail per rubric item     |
+| 023 | [Citations from the API](./recipes/023-api-citations/)               | Exact quotes and positions       |
 
 ## How tests work
 
