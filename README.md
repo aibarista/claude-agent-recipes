@@ -37,6 +37,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 018 | [Eval harness](./recipes/018-eval-harness/)                          | Score cases, list each failure   |
 | 019 | [Ask questions about a PDF](./recipes/019-pdf-questions/)            | Send a PDF as a `document` block |
 | 020 | [Retry with backoff](./recipes/020-retry-backoff/)                   | Retry 429/529, not 400           |
+| 021 | [Write alt text for an image](./recipes/021-image-alt-text/)         | Image type from its first bytes  |
 
 ## How tests work
 
