@@ -1,0 +1,71 @@
+{
+  "id": "msg_fixture_023_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Yes, you can still return it, as long as it is unused. ",
+      "citations": null
+    },
+    {
+      "type": "text",
+      "text": "Returns are accepted within 30 days of delivery",
+      "citations": [
+        {
+          "type": "char_location",
+          "cited_text": "Unused items can be returned within 30 days of delivery. ",
+          "document_index": 0,
+          "document_title": "Returns policy",
+          "start_char_index": 0,
+          "end_char_index": 57,
+          "file_id": null
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": ", and the refund goes back to the card you paid with within 5 working days.",
+      "citations": [
+        {
+          "type": "char_location",
+          "cited_text": "Refunds go to the original card within 5 working days.",
+          "document_index": 0,
+          "document_title": "Returns policy",
+          "start_char_index": 100,
+          "end_char_index": 154,
+          "file_id": null
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": " Return shipping is free for orders over £50",
+      "citations": [
+        {
+          "type": "char_location",
+          "cited_text": "Return labels are free for orders over £50; below that, £4.50 is taken off the refund.",
+          "document_index": 1,
+          "document_title": "Shipping policy",
+          "start_char_index": 35,
+          "end_char_index": 121,
+          "file_id": null
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": ", so check your order total first.",
+      "citations": null
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 612,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 74
+  }
+}
