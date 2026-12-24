@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_026_4",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Thanks for your message. I'm away from 28 December to 2 January and will reply when I'm back. For anything urgent, please contact Sam at sam@example.com."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 583, "output_tokens": 43 }
+}
