@@ -41,6 +41,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 022 | [Grade an answer](./recipes/022-grade-answer/)                       | Pass or fail per rubric item     |
 | 023 | [Citations from the API](./recipes/023-api-citations/)               | Exact quotes and positions       |
 | 024 | [Use the tools of an MCP server](./recipes/024-mcp-tools/)           | MCP tools as Claude tools        |
+| 025 | [Run many prompts at once](./recipes/025-concurrency-limit/)         | A limit, results kept in order   |
 
 ## How tests work
 
