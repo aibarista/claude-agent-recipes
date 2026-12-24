@@ -40,6 +40,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 021 | [Write alt text for an image](./recipes/021-image-alt-text/)         | Image type from its first bytes  |
 | 022 | [Grade an answer](./recipes/022-grade-answer/)                       | Pass or fail per rubric item     |
 | 023 | [Citations from the API](./recipes/023-api-citations/)               | Exact quotes and positions       |
+| 024 | [Use the tools of an MCP server](./recipes/024-mcp-tools/)           | MCP tools as Claude tools        |
 
 ## How tests work
 
