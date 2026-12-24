@@ -1,0 +1,9 @@
+{
+  "status": 529,
+  "headers": { "request-id": "req_fixture_025_1" },
+  "body": {
+    "type": "error",
+    "error": { "type": "overloaded_error", "message": "Overloaded" },
+    "request_id": "req_fixture_025_1"
+  }
+}
