@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_024_5",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "There is no note with id n-9. Notes n-1 and n-2 exist; do you want me to read one of those?"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 702, "output_tokens": 29 }
+}
