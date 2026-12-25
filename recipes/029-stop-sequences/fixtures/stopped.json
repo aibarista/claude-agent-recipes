@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_029_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "<thinking>14:40 plus 95 minutes is 14:40 plus 1 hour 35 minutes, which is 16:15.</thinking>\n<answer>16:15"
+    }
+  ],
+  "stop_reason": "stop_sequence",
+  "stop_sequence": "</answer>",
+  "usage": { "input_tokens": 58, "output_tokens": 34 }
+}
