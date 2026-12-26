@@ -1,0 +1,9 @@
+{
+  "status": 401,
+  "headers": { "request-id": "req_fixture_032_2" },
+  "body": {
+    "type": "error",
+    "error": { "type": "authentication_error", "message": "invalid x-api-key" },
+    "request_id": "req_fixture_032_2"
+  }
+}
