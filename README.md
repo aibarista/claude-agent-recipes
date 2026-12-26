@@ -46,6 +46,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 027 | [Compare two images](./recipes/027-compare-images/)                  | Label each image, list changes   |
 | 028 | [Stop an agent at a cost budget](./recipes/028-cost-budget/)         | Add up usage, stop before over   |
 | 029 | [Stop at a stop sequence](./recipes/029-stop-sequences/)             | Which marker hit, not in text    |
+| 030 | [Rewrite the question](./recipes/030-rewrite-query/)                 | Queries from the chat, merged    |
 
 ## How tests work
 
