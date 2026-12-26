@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 export interface CitedAnswer {
   text: string;
@@ -68,7 +69,7 @@ export async function answerWithCitations(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/015-answer-citations/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const rules = JSON.parse(
     readFileSync(new URL("./fixtures/chunks.json", import.meta.url), "utf8"),
   ) as string[];

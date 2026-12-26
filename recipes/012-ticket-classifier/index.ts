@@ -1,4 +1,5 @@
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /**
  * The allowed labels, each with the rule for choosing it. The type, the prompt and the check
@@ -73,7 +74,7 @@ export async function classifyTicket(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/012-ticket-classifier/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const client = createClient();
   const tickets = [
     "I was charged twice for November. Please refund one of the payments.",

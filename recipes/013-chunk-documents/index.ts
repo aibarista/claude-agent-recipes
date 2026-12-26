@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
 
+import { isMain } from "../../shared/is-main.js";
+
 export interface ChunkOptions {
   /** The most characters a chunk may have. */
   size: number;
@@ -70,7 +72,7 @@ export function chunk(text: string, { size, overlap }: ChunkOptions): string[] {
 }
 
 // Run directly, no API key needed: npx tsx recipes/013-chunk-documents/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const handbook = readFileSync(new URL("./fixtures/handbook.txt", import.meta.url), "utf8");
   for (const [i, part] of chunk(handbook, { size: 300, overlap: 60 }).entries()) {
     console.log(`--- chunk ${i + 1}, ${part.length} characters ---\n${part}\n`);

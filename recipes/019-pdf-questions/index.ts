@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Every PDF file starts with these bytes. */
 const PDF_MAGIC = "%PDF-";
@@ -59,7 +60,7 @@ export async function askAboutPdf(
 
 // Run directly with a PDF file and a question:
 // ANTHROPIC_API_KEY=... npx tsx recipes/019-pdf-questions/index.ts <file.pdf> "<question>"
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const [path, question] = process.argv.slice(2);
   if (!path || !question) {
     console.error('Usage: index.ts <file.pdf> "<question>"');

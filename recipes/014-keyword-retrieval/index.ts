@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** How many chunks Claude gets to read. */
 export const TOP = 3;
@@ -97,7 +98,7 @@ export async function answerQuestion(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/014-keyword-retrieval/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const manual = JSON.parse(
     readFileSync(new URL("./fixtures/chunks.json", import.meta.url), "utf8"),
   ) as string[];

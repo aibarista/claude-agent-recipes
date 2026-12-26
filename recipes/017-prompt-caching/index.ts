@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** The short instruction that comes before the document. It never changes. */
 export const INSTRUCTIONS =
@@ -68,7 +69,7 @@ export async function askAboutDocument(
 // Run directly with a long text file (a few thousand words, so it is above the
 // minimum length that can be cached):
 // ANTHROPIC_API_KEY=... npx tsx recipes/017-prompt-caching/index.ts <file>
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const path = process.argv[2];
   if (!path) {
     console.error("Usage: index.ts <path to a long text file>");

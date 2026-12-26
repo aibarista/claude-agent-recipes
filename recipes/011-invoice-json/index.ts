@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 export interface LineItem {
   description: string;
@@ -91,7 +92,7 @@ export async function extractInvoice(client: MessagesClient, text: string): Prom
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/011-invoice-json/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const invoice = `BRIGHTWATER OFFICE SUPPLY          Invoice 4471
 Date: March 3, 2026
 

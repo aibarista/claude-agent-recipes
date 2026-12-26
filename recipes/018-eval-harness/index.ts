@@ -1,4 +1,5 @@
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** One test case: what goes in, and the answer you expect back. */
 export interface EvalCase<I, E> {
@@ -95,7 +96,7 @@ export const CASES: EvalCase<string, Label>[] = [
 ];
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/018-eval-harness/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const client = createClient();
   const report = await runEval(CASES, (ticket) => classify(client, ticket));
   console.log(formatReport(report));
