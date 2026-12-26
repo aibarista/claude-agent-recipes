@@ -34,6 +34,9 @@ recipes/NNN-short-slug/
 - Keep each recipe 50–150 lines of code. One idea per recipe.
 - Add the recipe to the table in the root `README.md` in the same PR. `pnpm test` fails
   (`shared/readme-index.test.ts`) when a recipe folder is missing from the table.
+- Also add it to exactly one topic in the "By topic" list under the table (basics, tool use,
+  structured output, RAG, agents, caching and cost, evals, documents and vision, errors and
+  scale). Use a relative link to the folder, like `[033 Name](./recipes/033-slug/)`.
 
 ## Git and PRs
 
