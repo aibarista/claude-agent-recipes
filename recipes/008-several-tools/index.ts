@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Most requests one question may use, so a loop that never settles still ends. */
 export const MAX_ROUNDS = 5;
@@ -124,7 +125,7 @@ export async function askWithTools(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/008-several-tools/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const question = "What is the weather in Tokyo, and how much is 100 USD in JPY?";
   console.log(await askWithTools(createClient(), question));
 }

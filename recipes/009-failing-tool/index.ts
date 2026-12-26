@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Most requests one question may use, so a loop that never settles still ends. */
 export const MAX_ROUNDS = 5;
@@ -79,6 +80,6 @@ export async function askAboutDelivery(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/009-failing-tool/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   console.log(await askAboutDelivery(createClient(), "When do orders A-100 and A-200 arrive?"));
 }

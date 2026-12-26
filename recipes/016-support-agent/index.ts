@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Most requests one customer message may use, so an agent that never settles still ends. */
 export const MAX_TURNS = 5;
@@ -122,7 +123,7 @@ export async function answerCustomer(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/016-support-agent/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const message = "Hi, I'd like to return my pour-over set from order A-1001. Can I get a refund?";
   const reply = await answerCustomer(createClient(), message);
   console.log(reply.text);

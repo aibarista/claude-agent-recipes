@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 export interface Contact {
   name: string;
@@ -62,7 +63,7 @@ export async function extractContact(client: MessagesClient, text: string): Prom
 }
 
 // Run directly: CLAUDE_MODEL=claude-haiku-5-5 ANTHROPIC_API_KEY=... npx tsx recipes/010-forced-tool/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const email = `Hi, thanks for the demo on Tuesday! Could you send the pricing for 40 seats?
 
 Priya Raman
