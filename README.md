@@ -50,6 +50,42 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 031 | [Summarize in two steps](./recipes/031-two-step-summary/)            | Map sections, reduce summaries   |
 | 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
 
+### By topic
+
+Each recipe is listed once, under the area it is mostly about.
+
+- **Basics:** [001 First message](./recipes/001-first-message/),
+  [002 System prompt](./recipes/002-system-prompt/),
+  [003 Multi-turn chat](./recipes/003-multi-turn-chat/),
+  [004 Handle max_tokens truncation](./recipes/004-max-tokens-truncation/),
+  [029 Stop at a stop sequence](./recipes/029-stop-sequences/)
+- **Tool use:** [006 Weather tool](./recipes/006-weather-tool/),
+  [007 Calculator tool](./recipes/007-calculator-tool/),
+  [008 Several tools](./recipes/008-several-tools/),
+  [009 Failing tool](./recipes/009-failing-tool/), [010 Forced tool](./recipes/010-forced-tool/),
+  [024 Use the tools of an MCP server](./recipes/024-mcp-tools/)
+- **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
+  [012 Ticket classifier](./recipes/012-ticket-classifier/)
+- **RAG:** [013 Chunk documents](./recipes/013-chunk-documents/),
+  [014 Keyword retrieval](./recipes/014-keyword-retrieval/),
+  [015 Answer with citations](./recipes/015-answer-citations/),
+  [023 Citations from the API](./recipes/023-api-citations/),
+  [030 Rewrite the question](./recipes/030-rewrite-query/)
+- **Agents:** [016 Support agent](./recipes/016-support-agent/),
+  [026 Ask the user a question](./recipes/026-ask-user/)
+- **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
+  [017 Prompt caching](./recipes/017-prompt-caching/),
+  [028 Stop an agent at a cost budget](./recipes/028-cost-budget/)
+- **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
+  [022 Grade an answer](./recipes/022-grade-answer/)
+- **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
+  [021 Write alt text for an image](./recipes/021-image-alt-text/),
+  [027 Compare two images](./recipes/027-compare-images/),
+  [031 Summarize in two steps](./recipes/031-two-step-summary/)
+- **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
+  [025 Run many prompts at once](./recipes/025-concurrency-limit/),
+  [032 Tell API errors apart](./recipes/032-api-errors/)
+
 ## How tests work
 
 Every recipe exports functions that take a `MessagesClient` as their first argument. The real
