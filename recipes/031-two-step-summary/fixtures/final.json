@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_031_4",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Northwind Coffee grew third-quarter 2026 revenue 12 percent to 4.2 million dollars on the strength of its subscription service (18,000 subscribers), while café sales stayed flat at 1.9 million dollars. Green coffee costs rose 22 percent and shipping slowed, so the 1 kg bag went from 28 to 31 dollars on 1 September. Café turnover fell to 19 percent, and the fourth-quarter plan adds a third Denver café, a decaf blend and a second supplier in Colombia."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 290,
+    "output_tokens": 98
+  }
+}
