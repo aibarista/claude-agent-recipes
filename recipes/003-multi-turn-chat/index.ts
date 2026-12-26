@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /**
  * A conversation that remembers earlier turns. The Messages API is stateless:
@@ -40,7 +41,7 @@ export class Chat {
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/003-multi-turn-chat/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const chat = new Chat(createClient(), { system: "Keep answers to one or two sentences." });
   console.log(await chat.send("My name is Ada and I'm learning TypeScript."));
   console.log(await chat.send("What's my name, and what am I learning?"));

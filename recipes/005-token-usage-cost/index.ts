@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Prices in dollars per million tokens. Look them up for your model and pass them in. */
 export interface Prices {
@@ -70,7 +71,7 @@ export async function askWithCost(
 
 // Run directly, with your model's input and output prices per million tokens:
 // ANTHROPIC_API_KEY=... npx tsx recipes/005-token-usage-cost/index.ts <input> <output>
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const [input, output] = process.argv.slice(2).map(Number);
   if (!input || !output) {
     console.error("Usage: index.ts <input price> <output price> (dollars per million tokens)");

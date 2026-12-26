@@ -1,6 +1,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /** Most requests one answer may use: the first call plus its continuations. */
 export const MAX_ROUNDS = 3;
@@ -55,7 +56,7 @@ export async function askToTheEnd(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/004-max-tokens-truncation/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   // A low limit on purpose, so the first answer is likely to be cut off.
   const answer = await askToTheEnd(createClient(), "Why does sourdough rise? Two sentences.", {
     maxTokens: 40,

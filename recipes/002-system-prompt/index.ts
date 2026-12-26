@@ -1,4 +1,5 @@
 import { createClient, MODEL, textOf, type MessagesClient } from "../../shared/client.js";
+import { isMain } from "../../shared/is-main.js";
 
 /**
  * Build a system prompt from a role description. The system prompt sits outside
@@ -24,7 +25,7 @@ export async function askAs(
 }
 
 // Run directly: ANTHROPIC_API_KEY=... npx tsx recipes/002-system-prompt/index.ts
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   const client = createClient();
   const question = "How should I water a cactus?";
   console.log(await askAs(client, "a pirate captain", question));
