@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_030_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "If you cancel the annual plan within 30 days of buying it, you are refunded in full to the original card. After 30 days you get a prorated credit for the unused months instead."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 214, "output_tokens": 41 }
+}

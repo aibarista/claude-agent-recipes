@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_030_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "[\"annual plan cancelled refunded\", \"prorated credit after cancelling annual plan\", \"money back cancel annual plan\"]"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 96, "output_tokens": 24 }
+}

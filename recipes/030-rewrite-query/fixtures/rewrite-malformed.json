@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_030_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Sure! Good queries would be: refund policy, annual plan refunds."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 96, "output_tokens": 15 }
+}
