@@ -48,6 +48,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 029 | [Stop at a stop sequence](./recipes/029-stop-sequences/)             | Which marker hit, not in text    |
 | 030 | [Rewrite the question](./recipes/030-rewrite-query/)                 | Queries from the chat, merged    |
 | 031 | [Summarize in two steps](./recipes/031-two-step-summary/)            | Map sections, reduce summaries   |
+| 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
 
 ## How tests work
 
