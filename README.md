@@ -53,6 +53,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                        | Claude orders ids, keep top k    |
 | 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)   | Drop old turns, keep tool pairs  |
 | 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)      | Ask twice, swapped; split is tie |
+| 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)   | Typed result, no retry           |
 
 ### By topic
 
@@ -92,7 +93,8 @@ Each recipe is listed once, under the area it is mostly about.
   [031 Summarize in two steps](./recipes/031-two-step-summary/)
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
-  [032 Tell API errors apart](./recipes/032-api-errors/)
+  [032 Tell API errors apart](./recipes/032-api-errors/),
+  [037 Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)
 
 ## How tests work
 
