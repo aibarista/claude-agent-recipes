@@ -1,0 +1,28 @@
+[
+  { "role": "user", "content": "Hi, I'm Ada. I'm planning a trip to Lisbon." },
+  { "role": "assistant", "content": "Hello Ada! Lisbon is a great choice." },
+  { "role": "user", "content": "What's the weather there right now?" },
+  {
+    "role": "assistant",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_fixture_035_1",
+        "name": "get_weather",
+        "input": { "city": "Lisbon" }
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "tool_result",
+        "tool_use_id": "toolu_fixture_035_1",
+        "content": "22°C, sunny"
+      }
+    ]
+  },
+  { "role": "assistant", "content": "It's 22°C and sunny in Lisbon." },
+  { "role": "user", "content": "Should I pack a jacket for the evenings?" }
+]
