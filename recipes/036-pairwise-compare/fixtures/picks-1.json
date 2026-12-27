@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_036_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"better\": 1, \"reason\": \"Answer 1 is correct and answers the question directly.\"}"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 182,
+    "output_tokens": 24
+  }
+}

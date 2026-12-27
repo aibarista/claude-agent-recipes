@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_036_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Both answers are fine, it depends on what you need."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 182,
+    "output_tokens": 13
+  }
+}
