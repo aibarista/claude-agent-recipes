@@ -52,6 +52,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 033 | [Retry invalid JSON](./recipes/033-json-retry/)                      | Send the error back, ask once    |
 | 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                        | Claude orders ids, keep top k    |
 | 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)   | Drop old turns, keep tool pairs  |
+| 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)      | Ask twice, swapped; split is tie |
 
 ### By topic
 
@@ -83,7 +84,8 @@ Each recipe is listed once, under the area it is mostly about.
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/)
 - **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
-  [022 Grade an answer](./recipes/022-grade-answer/)
+  [022 Grade an answer](./recipes/022-grade-answer/),
+  [036 Compare two answers pairwise](./recipes/036-pairwise-compare/)
 - **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
