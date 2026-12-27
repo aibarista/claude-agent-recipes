@@ -5,6 +5,7 @@ import {
   isMessageFixture,
   messageProblems,
   recipeNumberOf,
+  toolUseIds,
 } from "./fixture-shape.js";
 
 const FILE = "recipes/006-weather-tool/fixtures/sample.json";
@@ -24,7 +25,12 @@ function sample(overrides: Record<string, unknown> = {}): Record<string, unknown
   };
 }
 
-const toolUse = { type: "tool_use", id: "toolu_1", name: "get_weather", input: { city: "Oslo" } };
+const toolUse = {
+  type: "tool_use",
+  id: "toolu_fixture_006_1",
+  name: "get_weather",
+  input: { city: "Oslo" },
+};
 
 describe("messageProblems", () => {
   it("accepts a valid fixture", () => {
@@ -97,6 +103,21 @@ describe("messageProblems", () => {
     ]);
   });
 
+  it("checks the tool_use id format and the recipe number", () => {
+    const withId = (id: string) =>
+      sample({ content: [{ ...toolUse, id }], stop_reason: "tool_use" });
+    expect(messageProblems(FILE, withId("toolu_fixture_006_2"))).toEqual([]);
+    expect(messageProblems(FILE, withId("toolu_01AbC"))).toEqual([
+      `${FILE}: content[0].id should look like toolu_fixture_<NNN>_<n>, got "toolu_01AbC"`,
+    ]);
+    expect(messageProblems(FILE, withId("toolu_fixture_006_0"))[0]).toContain(
+      `${FILE}: content[0].id should look`,
+    );
+    expect(messageProblems(FILE, withId("toolu_fixture_007_1"))).toEqual([
+      `${FILE}: content[0].id toolu_fixture_007_1 should use the recipe number 006`,
+    ]);
+  });
+
   it("checks the token counts in usage", () => {
     expect(messageProblems(FILE, sample({ usage: { input_tokens: 10 } }))).toEqual([
       `${FILE}: usage.output_tokens should be a whole number >= 0`,
@@ -134,5 +155,27 @@ describe("duplicateIds", () => {
       ["c.json", "msg_fixture_001_2"],
     ]);
     expect(duplicateIds(ids)).toEqual(["msg_fixture_001_1 is used by a.json, b.json"]);
+  });
+
+  it("lists tool_use ids shared across files or repeated in one file", () => {
+    const ids = new Map([
+      ["a.json", ["toolu_fixture_001_1", "toolu_fixture_001_2"]],
+      ["b.json", ["toolu_fixture_001_2"]],
+      ["c.json", ["toolu_fixture_001_3", "toolu_fixture_001_3"]],
+      ["d.json", []],
+    ]);
+    expect(duplicateIds(ids)).toEqual([
+      "toolu_fixture_001_2 is used by a.json, b.json",
+      "toolu_fixture_001_3 is used by c.json",
+    ]);
+  });
+});
+
+describe("toolUseIds", () => {
+  it("returns the tool_use ids in order and skips other blocks", () => {
+    const second = { ...toolUse, id: "toolu_fixture_006_2" };
+    const json = sample({ content: [{ type: "text", text: "Checking." }, toolUse, second] });
+    expect(toolUseIds(json)).toEqual(["toolu_fixture_006_1", "toolu_fixture_006_2"]);
+    expect(toolUseIds(sample())).toEqual([]);
   });
 });
