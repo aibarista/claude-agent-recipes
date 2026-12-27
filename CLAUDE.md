@@ -31,6 +31,10 @@ recipes/NNN-short-slug/
   `msg_fixture_<NNN>_<n>` (unique, with the recipe's own number) and keep them minimal.
   `tool_use` block ids follow the same rule: `toolu_fixture_<NNN>_<n>`, unique across fixtures.
   `pnpm test` fails (`shared/fixtures.test.ts`) when a message fixture does not match the shape.
+- Every file in `fixtures/` must be used by that recipe's `index.test.ts`, mentioned by its file
+  name (`memo.pdf`) or its quoted name without the extension (`fixture("answer")`). Delete
+  fixtures you stop using; `pnpm test` fails (`shared/fixture-usage.test.ts`) and names each
+  unused file.
 - Tests check behaviour: what the recipe sends (`client.requests`) and what it returns.
 - Keep each recipe 50–150 lines of code. One idea per recipe.
 - Add the recipe to the table in the root `README.md` in the same PR. `pnpm test` fails
