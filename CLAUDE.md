@@ -29,6 +29,7 @@ recipes/NNN-short-slug/
 - Use `MODEL` from `shared/client.ts`; do not hard-code model names in recipes.
 - Fixtures are hand-written to match the API response shape. Give them ids like
   `msg_fixture_<NNN>_<n>` (unique, with the recipe's own number) and keep them minimal.
+  `tool_use` block ids follow the same rule: `toolu_fixture_<NNN>_<n>`, unique across fixtures.
   `pnpm test` fails (`shared/fixtures.test.ts`) when a message fixture does not match the shape.
 - Tests check behaviour: what the recipe sends (`client.requests`) and what it returns.
 - Keep each recipe 50–150 lines of code. One idea per recipe.
