@@ -1,0 +1,5 @@
+Warehouse stock, March
+Site          Item         Units
+Leeds, UK     Pallet jack  12
+York          Shrink wrap  340
+Hull          Tape gun     58
