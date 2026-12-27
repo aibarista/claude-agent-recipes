@@ -49,6 +49,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 030 | [Rewrite the question](./recipes/030-rewrite-query/)                 | Queries from the chat, merged    |
 | 031 | [Summarize in two steps](./recipes/031-two-step-summary/)            | Map sections, reduce summaries   |
 | 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
+| 033 | [Retry invalid JSON](./recipes/033-json-retry/)                      | Send the error back, ask once    |
 
 ### By topic
 
@@ -65,7 +66,8 @@ Each recipe is listed once, under the area it is mostly about.
   [009 Failing tool](./recipes/009-failing-tool/), [010 Forced tool](./recipes/010-forced-tool/),
   [024 Use the tools of an MCP server](./recipes/024-mcp-tools/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
-  [012 Ticket classifier](./recipes/012-ticket-classifier/)
+  [012 Ticket classifier](./recipes/012-ticket-classifier/),
+  [033 Retry invalid JSON](./recipes/033-json-retry/)
 - **RAG:** [013 Chunk documents](./recipes/013-chunk-documents/),
   [014 Keyword retrieval](./recipes/014-keyword-retrieval/),
   [015 Answer with citations](./recipes/015-answer-citations/),
