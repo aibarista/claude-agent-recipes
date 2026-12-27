@@ -51,6 +51,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
 | 033 | [Retry invalid JSON](./recipes/033-json-retry/)                      | Send the error back, ask once    |
 | 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                        | Claude orders ids, keep top k    |
+| 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)   | Drop old turns, keep tool pairs  |
 
 ### By topic
 
@@ -59,6 +60,7 @@ Each recipe is listed once, under the area it is mostly about.
 - **Basics:** [001 First message](./recipes/001-first-message/),
   [002 System prompt](./recipes/002-system-prompt/),
   [003 Multi-turn chat](./recipes/003-multi-turn-chat/),
+  [035 Trim chat history to a token budget](./recipes/035-trim-history/),
   [004 Handle max_tokens truncation](./recipes/004-max-tokens-truncation/),
   [029 Stop at a stop sequence](./recipes/029-stop-sequences/)
 - **Tool use:** [006 Weather tool](./recipes/006-weather-tool/),
