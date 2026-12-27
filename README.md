@@ -54,6 +54,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)   | Drop old turns, keep tool pairs  |
 | 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)      | Ask twice, swapped; split is tie |
 | 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)   | Typed result, no retry           |
+| 038 | [Log every call with a client wrapper](./recipes/038-call-log/)      | Wrap the client, log each call   |
 
 ### By topic
 
@@ -94,7 +95,8 @@ Each recipe is listed once, under the area it is mostly about.
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
-  [037 Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)
+  [037 Handle a refusal stop reason](./recipes/037-refusal-stop-reason/),
+  [038 Log every call with a client wrapper](./recipes/038-call-log/)
 
 ## How tests work
 
