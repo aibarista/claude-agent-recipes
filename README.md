@@ -55,6 +55,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)      | Ask twice, swapped; split is tie |
 | 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)   | Typed result, no retry           |
 | 038 | [Log every call with a client wrapper](./recipes/038-call-log/)      | Wrap the client, log each call   |
+| 039 | [Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)    | CSV rows checked against header  |
 
 ### By topic
 
@@ -91,7 +92,8 @@ Each recipe is listed once, under the area it is mostly about.
 - **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
-  [031 Summarize in two steps](./recipes/031-two-step-summary/)
+  [031 Summarize in two steps](./recipes/031-two-step-summary/),
+  [039 Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
