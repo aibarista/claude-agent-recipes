@@ -50,6 +50,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 031 | [Summarize in two steps](./recipes/031-two-step-summary/)            | Map sections, reduce summaries   |
 | 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
 | 033 | [Retry invalid JSON](./recipes/033-json-retry/)                      | Send the error back, ask once    |
+| 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                        | Claude orders ids, keep top k    |
 
 ### By topic
 
@@ -72,7 +73,8 @@ Each recipe is listed once, under the area it is mostly about.
   [014 Keyword retrieval](./recipes/014-keyword-retrieval/),
   [015 Answer with citations](./recipes/015-answer-citations/),
   [023 Citations from the API](./recipes/023-api-citations/),
-  [030 Rewrite the question](./recipes/030-rewrite-query/)
+  [030 Rewrite the question](./recipes/030-rewrite-query/),
+  [034 Rerank chunks](./recipes/034-rerank-chunks/)
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
   [026 Ask the user a question](./recipes/026-ask-user/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
