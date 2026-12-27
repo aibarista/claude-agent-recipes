@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
 
-import { duplicateIds, isMessageFixture, messageProblems } from "./fixture-shape.js";
+import { duplicateIds, isMessageFixture, messageProblems, toolUseIds } from "./fixture-shape.js";
 
 const root = new URL("../", import.meta.url);
 
@@ -50,5 +50,10 @@ describe("message fixtures", () => {
   it("uses each id once", () => {
     const ids = new Map([...messages].map(([file, json]) => [file, String(json.id)]));
     expect(duplicateIds(ids), "fixture ids used more than once").toEqual([]);
+  });
+
+  it("uses each tool_use id once", () => {
+    const ids = new Map([...messages].map(([file, json]) => [file, toolUseIds(json)]));
+    expect(duplicateIds(ids), "tool_use ids used more than once").toEqual([]);
   });
 });

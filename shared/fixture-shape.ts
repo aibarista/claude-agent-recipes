@@ -35,7 +35,28 @@ export function recipeNumberOf(file: string): string | undefined {
   return /(?:^|\/)recipes\/(\d{3})-[^/]+\//.exec(file)?.[1];
 }
 
-function contentProblems(file: string, content: unknown): string[] {
+/** Problems with a fixture id like `msg_fixture_006_1`: its format, then its recipe number. */
+function idProblems(
+  file: string,
+  field: string,
+  prefix: string,
+  value: unknown,
+  number: string | undefined,
+): string[] {
+  const id = typeof value === "string" ? value : undefined;
+  const match = id ? new RegExp(`^${prefix}_fixture_(\\d{3})_[1-9]\\d*$`).exec(id) : null;
+  if (!match) {
+    return [
+      `${file}: ${field} should look like ${prefix}_fixture_<NNN>_<n>, got ${JSON.stringify(value)}`,
+    ];
+  }
+  if (number && match[1] !== number) {
+    return [`${file}: ${field} ${id} should use the recipe number ${number}`];
+  }
+  return [];
+}
+
+function contentProblems(file: string, content: unknown, number: string | undefined): string[] {
   if (!Array.isArray(content)) return [`${file}: content should be an array`];
   if (content.length === 0) return [`${file}: content should not be empty`];
   const problems: string[] = [];
@@ -48,6 +69,8 @@ function contentProblems(file: string, content: unknown): string[] {
     } else if (block.type === "tool_use") {
       if (typeof block.id !== "string" || block.id === "") {
         problems.push(`${file}: ${field}.id should be a non-empty string`);
+      } else {
+        problems.push(...idProblems(file, `${field}.id`, "toolu", block.id, number));
       }
       if (typeof block.name !== "string" || block.name === "") {
         problems.push(`${file}: ${field}.name should be a non-empty string`);
@@ -76,20 +99,12 @@ function usageProblems(file: string, usage: unknown): string[] {
 export function messageProblems(file: string, json: Json): string[] {
   const problems: string[] = [];
   const number = recipeNumberOf(file);
-  const id = typeof json.id === "string" ? json.id : undefined;
-  const idMatch = id ? /^msg_fixture_(\d{3})_[1-9]\d*$/.exec(id) : null;
-  if (!idMatch) {
-    problems.push(
-      `${file}: id should look like msg_fixture_<NNN>_<n>, got ${JSON.stringify(json.id)}`,
-    );
-  } else if (number && idMatch[1] !== number) {
-    problems.push(`${file}: id ${id} should use the recipe number ${number}`);
-  }
+  problems.push(...idProblems(file, "id", "msg", json.id, number));
   if (json.role !== "assistant") problems.push(`${file}: role should be "assistant"`);
   if (typeof json.model !== "string" || json.model === "") {
     problems.push(`${file}: model should be a non-empty string`);
   }
-  problems.push(...contentProblems(file, json.content));
+  problems.push(...contentProblems(file, json.content, number));
 
   const stopReason = json.stop_reason;
   if (typeof stopReason !== "string" || !STOP_REASONS.includes(stopReason)) {
@@ -119,11 +134,27 @@ export function messageProblems(file: string, json: Json): string[] {
   return problems;
 }
 
-/** Ids used by more than one fixture, with the files that share each. */
-export function duplicateIds(ids: Map<string, string>): string[] {
+/** The ids of the tool_use blocks in a message fixture, in order. */
+export function toolUseIds(json: Json): string[] {
+  if (!Array.isArray(json.content)) return [];
+  return json.content
+    .filter((block: unknown): block is Json => isObject(block) && block.type === "tool_use")
+    .map((block) => block.id)
+    .filter((id): id is string => typeof id === "string");
+}
+
+/**
+ * Ids used more than once, with the files that use each. A file maps to one id
+ * (a message id) or to a list of ids (its tool_use ids).
+ */
+export function duplicateIds(ids: Map<string, string | readonly string[]>): string[] {
   const byId = new Map<string, string[]>();
-  for (const [file, id] of ids) byId.set(id, [...(byId.get(id) ?? []), file]);
+  for (const [file, value] of ids) {
+    for (const id of typeof value === "string" ? [value] : value) {
+      byId.set(id, [...(byId.get(id) ?? []), file]);
+    }
+  }
   return [...byId]
     .filter(([, files]) => files.length > 1)
-    .map(([id, files]) => `${id} is used by ${files.join(", ")}`);
+    .map(([id, files]) => `${id} is used by ${[...new Set(files)].join(", ")}`);
 }
