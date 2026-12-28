@@ -56,6 +56,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)   | Typed result, no retry           |
 | 038 | [Log every call with a client wrapper](./recipes/038-call-log/)      | Wrap the client, log each call   |
 | 039 | [Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)    | CSV rows checked against header  |
+| 040 | [Plan the steps, then run them](./recipes/040-plan-and-run/)         | JSON plan, one request per step  |
 
 ### By topic
 
@@ -82,7 +83,8 @@ Each recipe is listed once, under the area it is mostly about.
   [030 Rewrite the question](./recipes/030-rewrite-query/),
   [034 Rerank chunks](./recipes/034-rerank-chunks/)
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
-  [026 Ask the user a question](./recipes/026-ask-user/)
+  [026 Ask the user a question](./recipes/026-ask-user/),
+  [040 Plan the steps, then run them](./recipes/040-plan-and-run/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/)
