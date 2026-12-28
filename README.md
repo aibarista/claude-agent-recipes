@@ -15,49 +15,50 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 
 ## Recipes
 
-| #   | Recipe                                                               | Shows                            |
-| --- | -------------------------------------------------------------------- | -------------------------------- |
-| 001 | [First message](./recipes/001-first-message/)                        | One call, one answer, `textOf()` |
-| 002 | [System prompt](./recipes/002-system-prompt/)                        | Set role and tone with `system`  |
-| 003 | [Multi-turn chat](./recipes/003-multi-turn-chat/)                    | Keep history across turns        |
-| 004 | [Handle max_tokens truncation](./recipes/004-max-tokens-truncation/) | Continue a cut-off answer        |
-| 005 | [Token usage and cost](./recipes/005-token-usage-cost/)              | Price a response from `usage`    |
-| 006 | [Weather tool](./recipes/006-weather-tool/)                          | Run a tool and return its result |
-| 007 | [Calculator tool](./recipes/007-calculator-tool/)                    | Validate tool input, `is_error`  |
-| 008 | [Several tools](./recipes/008-several-tools/)                        | Route calls to the right tool    |
-| 009 | [Failing tool](./recipes/009-failing-tool/)                          | Send a thrown error to Claude    |
-| 010 | [Forced tool](./recipes/010-forced-tool/)                            | Get structured data from a tool  |
-| 011 | [Invoice JSON](./recipes/011-invoice-json/)                          | Check JSON with a small guard    |
-| 012 | [Ticket classifier](./recipes/012-ticket-classifier/)                | Reject labels outside a list     |
-| 013 | [Chunk documents](./recipes/013-chunk-documents/)                    | Split text for RAG, with overlap |
-| 014 | [Keyword retrieval](./recipes/014-keyword-retrieval/)                | Answer from the best 3 chunks    |
-| 015 | [Answer with citations](./recipes/015-answer-citations/)             | Cite sources as `[2]`, check ids |
-| 016 | [Support agent](./recipes/016-support-agent/)                        | Two tools, a prompt, a turn cap  |
-| 017 | [Prompt caching](./recipes/017-prompt-caching/)                      | Cache a long system prompt       |
-| 018 | [Eval harness](./recipes/018-eval-harness/)                          | Score cases, list each failure   |
-| 019 | [Ask questions about a PDF](./recipes/019-pdf-questions/)            | Send a PDF as a `document` block |
-| 020 | [Retry with backoff](./recipes/020-retry-backoff/)                   | Retry 429/529, not 400           |
-| 021 | [Write alt text for an image](./recipes/021-image-alt-text/)         | Image type from its first bytes  |
-| 022 | [Grade an answer](./recipes/022-grade-answer/)                       | Pass or fail per rubric item     |
-| 023 | [Citations from the API](./recipes/023-api-citations/)               | Exact quotes and positions       |
-| 024 | [Use the tools of an MCP server](./recipes/024-mcp-tools/)           | MCP tools as Claude tools        |
-| 025 | [Run many prompts at once](./recipes/025-concurrency-limit/)         | A limit, results kept in order   |
-| 026 | [Ask the user a question](./recipes/026-ask-user/)                   | Ask for missing details, a cap   |
-| 027 | [Compare two images](./recipes/027-compare-images/)                  | Label each image, list changes   |
-| 028 | [Stop an agent at a cost budget](./recipes/028-cost-budget/)         | Add up usage, stop before over   |
-| 029 | [Stop at a stop sequence](./recipes/029-stop-sequences/)             | Which marker hit, not in text    |
-| 030 | [Rewrite the question](./recipes/030-rewrite-query/)                 | Queries from the chat, merged    |
-| 031 | [Summarize in two steps](./recipes/031-two-step-summary/)            | Map sections, reduce summaries   |
-| 032 | [Tell API errors apart](./recipes/032-api-errors/)                   | Sort by error class, not message |
-| 033 | [Retry invalid JSON](./recipes/033-json-retry/)                      | Send the error back, ask once    |
-| 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                        | Claude orders ids, keep top k    |
-| 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)   | Drop old turns, keep tool pairs  |
-| 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)      | Ask twice, swapped; split is tie |
-| 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)   | Typed result, no retry           |
-| 038 | [Log every call with a client wrapper](./recipes/038-call-log/)      | Wrap the client, log each call   |
-| 039 | [Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)    | CSV rows checked against header  |
-| 040 | [Plan the steps, then run them](./recipes/040-plan-and-run/)         | JSON plan, one request per step  |
-| 041 | [Say "not in the documents"](./recipes/041-not-found/)               | `NOT_FOUND` marker, no guess     |
+| #   | Recipe                                                                      | Shows                            |
+| --- | --------------------------------------------------------------------------- | -------------------------------- |
+| 001 | [First message](./recipes/001-first-message/)                               | One call, one answer, `textOf()` |
+| 002 | [System prompt](./recipes/002-system-prompt/)                               | Set role and tone with `system`  |
+| 003 | [Multi-turn chat](./recipes/003-multi-turn-chat/)                           | Keep history across turns        |
+| 004 | [Handle max_tokens truncation](./recipes/004-max-tokens-truncation/)        | Continue a cut-off answer        |
+| 005 | [Token usage and cost](./recipes/005-token-usage-cost/)                     | Price a response from `usage`    |
+| 006 | [Weather tool](./recipes/006-weather-tool/)                                 | Run a tool and return its result |
+| 007 | [Calculator tool](./recipes/007-calculator-tool/)                           | Validate tool input, `is_error`  |
+| 008 | [Several tools](./recipes/008-several-tools/)                               | Route calls to the right tool    |
+| 009 | [Failing tool](./recipes/009-failing-tool/)                                 | Send a thrown error to Claude    |
+| 010 | [Forced tool](./recipes/010-forced-tool/)                                   | Get structured data from a tool  |
+| 011 | [Invoice JSON](./recipes/011-invoice-json/)                                 | Check JSON with a small guard    |
+| 012 | [Ticket classifier](./recipes/012-ticket-classifier/)                       | Reject labels outside a list     |
+| 013 | [Chunk documents](./recipes/013-chunk-documents/)                           | Split text for RAG, with overlap |
+| 014 | [Keyword retrieval](./recipes/014-keyword-retrieval/)                       | Answer from the best 3 chunks    |
+| 015 | [Answer with citations](./recipes/015-answer-citations/)                    | Cite sources as `[2]`, check ids |
+| 016 | [Support agent](./recipes/016-support-agent/)                               | Two tools, a prompt, a turn cap  |
+| 017 | [Prompt caching](./recipes/017-prompt-caching/)                             | Cache a long system prompt       |
+| 018 | [Eval harness](./recipes/018-eval-harness/)                                 | Score cases, list each failure   |
+| 019 | [Ask questions about a PDF](./recipes/019-pdf-questions/)                   | Send a PDF as a `document` block |
+| 020 | [Retry with backoff](./recipes/020-retry-backoff/)                          | Retry 429/529, not 400           |
+| 021 | [Write alt text for an image](./recipes/021-image-alt-text/)                | Image type from its first bytes  |
+| 022 | [Grade an answer](./recipes/022-grade-answer/)                              | Pass or fail per rubric item     |
+| 023 | [Citations from the API](./recipes/023-api-citations/)                      | Exact quotes and positions       |
+| 024 | [Use the tools of an MCP server](./recipes/024-mcp-tools/)                  | MCP tools as Claude tools        |
+| 025 | [Run many prompts at once](./recipes/025-concurrency-limit/)                | A limit, results kept in order   |
+| 026 | [Ask the user a question](./recipes/026-ask-user/)                          | Ask for missing details, a cap   |
+| 027 | [Compare two images](./recipes/027-compare-images/)                         | Label each image, list changes   |
+| 028 | [Stop an agent at a cost budget](./recipes/028-cost-budget/)                | Add up usage, stop before over   |
+| 029 | [Stop at a stop sequence](./recipes/029-stop-sequences/)                    | Which marker hit, not in text    |
+| 030 | [Rewrite the question](./recipes/030-rewrite-query/)                        | Queries from the chat, merged    |
+| 031 | [Summarize in two steps](./recipes/031-two-step-summary/)                   | Map sections, reduce summaries   |
+| 032 | [Tell API errors apart](./recipes/032-api-errors/)                          | Sort by error class, not message |
+| 033 | [Retry invalid JSON](./recipes/033-json-retry/)                             | Send the error back, ask once    |
+| 034 | [Rerank chunks](./recipes/034-rerank-chunks/)                               | Claude orders ids, keep top k    |
+| 035 | [Trim chat history to a token budget](./recipes/035-trim-history/)          | Drop old turns, keep tool pairs  |
+| 036 | [Compare two answers pairwise](./recipes/036-pairwise-compare/)             | Ask twice, swapped; split is tie |
+| 037 | [Handle a refusal stop reason](./recipes/037-refusal-stop-reason/)          | Typed result, no retry           |
+| 038 | [Log every call with a client wrapper](./recipes/038-call-log/)             | Wrap the client, log each call   |
+| 039 | [Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)           | CSV rows checked against header  |
+| 040 | [Plan the steps, then run them](./recipes/040-plan-and-run/)                | JSON plan, one request per step  |
+| 041 | [Say "not in the documents"](./recipes/041-not-found/)                      | `NOT_FOUND` marker, no guess     |
+| 042 | [Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/) | All results in one user message  |
 
 ### By topic
 
@@ -73,7 +74,8 @@ Each recipe is listed once, under the area it is mostly about.
   [007 Calculator tool](./recipes/007-calculator-tool/),
   [008 Several tools](./recipes/008-several-tools/),
   [009 Failing tool](./recipes/009-failing-tool/), [010 Forced tool](./recipes/010-forced-tool/),
-  [024 Use the tools of an MCP server](./recipes/024-mcp-tools/)
+  [024 Use the tools of an MCP server](./recipes/024-mcp-tools/),
+  [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
   [012 Ticket classifier](./recipes/012-ticket-classifier/),
   [033 Retry invalid JSON](./recipes/033-json-retry/)
