@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_042_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "Oslo is 3°C with light rain; Tokyo is 18°C and cloudy." }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 561, "output_tokens": 21 }
+}
