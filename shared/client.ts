@@ -32,3 +32,27 @@ export function toolUseBlocks(message: Anthropic.Message): Anthropic.ToolUseBloc
     (block): block is Anthropic.ToolUseBlock => block.type === "tool_use",
   );
 }
+
+/**
+ * The `tool_result` block that answers one `tool_use` block. `is_error: true` is
+ * set only when `isError` is true, so a normal result carries no `is_error` field.
+ *
+ * @example
+ * const [call] = toolUseBlocks(response);
+ * const result = toolResult(call, "18°C and sunny");
+ * const failed = toolResult(call, "City not found", { isError: true });
+ * messages.push({ role: "user", content: [result] });
+ */
+export function toolResult(
+  call: Anthropic.ToolUseBlock,
+  content: Anthropic.ToolResultBlockParam["content"],
+  options: { isError?: boolean } = {},
+): Anthropic.ToolResultBlockParam {
+  const block: Anthropic.ToolResultBlockParam = {
+    type: "tool_result",
+    tool_use_id: call.id,
+    content,
+  };
+  if (options.isError === true) block.is_error = true;
+  return block;
+}
