@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_040_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Lodging: 3,600 dollars (6 rooms for 2 nights at 300 dollars). Food: 1,500 dollars (about 42 dollars per person per day). Activities: 900 dollars."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 210,
+    "output_tokens": 48
+  }
+}
