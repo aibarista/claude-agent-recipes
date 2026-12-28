@@ -154,7 +154,8 @@ To run only one recipe's tests: `pnpm test recipes/<folder>`.
 
 ```
 recipes/NNN-slug/   one recipe: README, index.ts, index.test.ts, fixtures/
-shared/             client factory, fake client for tests, isMain(), README and fixture checks
+shared/             client factory, textOf(), toolUseBlocks(), toolResult(), fake client for tests,
+                    isMain(), README and fixture checks
 ```
 
 ## Contributing
