@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_041_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "NOT_FOUND\n\nThe chunks cover paid leave and sick leave, but not leave for a new child."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 194,
+    "output_tokens": 21
+  }
+}
