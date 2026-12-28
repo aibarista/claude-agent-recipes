@@ -59,6 +59,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 040 | [Plan the steps, then run them](./recipes/040-plan-and-run/)                | JSON plan, one request per step  |
 | 041 | [Say "not in the documents"](./recipes/041-not-found/)                      | `NOT_FOUND` marker, no guess     |
 | 042 | [Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/) | All results in one user message  |
+| 043 | [Classify many short texts in one request](./recipes/043-classify-many/)    | One request, every id checked    |
 
 ### By topic
 
@@ -78,7 +79,8 @@ Each recipe is listed once, under the area it is mostly about.
   [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
   [012 Ticket classifier](./recipes/012-ticket-classifier/),
-  [033 Retry invalid JSON](./recipes/033-json-retry/)
+  [033 Retry invalid JSON](./recipes/033-json-retry/),
+  [043 Classify many short texts in one request](./recipes/043-classify-many/)
 - **RAG:** [013 Chunk documents](./recipes/013-chunk-documents/),
   [014 Keyword retrieval](./recipes/014-keyword-retrieval/),
   [015 Answer with citations](./recipes/015-answer-citations/),
