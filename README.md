@@ -61,6 +61,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 042 | [Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/) | All results in one user message  |
 | 043 | [Classify many short texts in one request](./recipes/043-classify-many/)    | One request, every id checked    |
 | 044 | [Read a receipt photo as JSON](./recipes/044-receipt-photo/)                | Image in, totals checked         |
+| 046 | [Cache a growing conversation](./recipes/046-cache-chat/)                   | One breakpoint, moved each turn  |
 
 ### By topic
 
@@ -94,7 +95,8 @@ Each recipe is listed once, under the area it is mostly about.
   [040 Plan the steps, then run them](./recipes/040-plan-and-run/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
-  [028 Stop an agent at a cost budget](./recipes/028-cost-budget/)
+  [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
+  [046 Cache a growing conversation](./recipes/046-cache-chat/)
 - **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
   [022 Grade an answer](./recipes/022-grade-answer/),
   [036 Compare two answers pairwise](./recipes/036-pairwise-compare/)
