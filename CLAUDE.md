@@ -36,7 +36,10 @@ recipes/NNN-short-slug/
   fixtures you stop using; `pnpm test` fails (`shared/fixture-usage.test.ts`) and names each
   unused file.
 - Tests check behaviour: what the recipe sends (`client.requests`) and what it returns.
-- Keep each recipe 50–150 lines of code. One idea per recipe.
+- Keep each recipe 50–150 lines of code. One idea per recipe. `pnpm test` fails
+  (`shared/line-count.test.ts`) and names the file and its count when an `index.ts` has fewer
+  or more code lines (blank lines and comments do not count). Recipes that predate the check are
+  listed in `KNOWN_OUTSIDE_RANGE` there; do not add to that list.
 - Add the recipe to the table in the root `README.md` in the same PR. `pnpm test` fails
   (`shared/readme-index.test.ts`) when a recipe folder is missing from the table.
 - Also add it to exactly one topic in the "By topic" list under the table (basics, tool use,
