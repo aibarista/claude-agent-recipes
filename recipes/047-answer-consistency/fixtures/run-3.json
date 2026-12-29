@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_047_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "Sydney" }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 24, "output_tokens": 2 }
+}
