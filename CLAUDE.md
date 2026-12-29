@@ -27,6 +27,9 @@ recipes/NNN-short-slug/
 - Numbers are 3 digits, the next free number in order. Slugs are short and lowercase.
 - Recipes import only from `../../shared/` and npm packages, never from another recipe.
 - Use `MODEL` from `shared/client.ts`; do not hard-code model names in recipes.
+  `pnpm test` fails (`shared/recipe-rules.test.ts`) and names the file and the import or string
+  when an `index.ts` or `index.test.ts` imports from another recipe or writes a model id like
+  `claude-sonnet-5-5` outside a comment. Fixture files are not checked.
 - Fixtures are hand-written to match the API response shape. Give them ids like
   `msg_fixture_<NNN>_<n>` (unique, with the recipe's own number) and keep them minimal.
   `tool_use` block ids follow the same rule: `toolu_fixture_<NNN>_<n>`, unique across fixtures.
