@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_048_5",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Since you are vegetarian, how about a halloumi and roasted pepper wrap with hummus? It takes about 15 minutes and packs well for lunch."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 701, "output_tokens": 40 }
+}

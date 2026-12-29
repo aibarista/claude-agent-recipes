@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_048_3",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Try a 20-minute chickpea and spinach curry: fry an onion with garlic and curry paste, add a tin of chickpeas, a tin of tomatoes and two handfuls of spinach, and serve it with rice."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 790, "output_tokens": 48 }
+}
