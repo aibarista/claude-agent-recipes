@@ -164,6 +164,17 @@ update a fixture after a live run, copy the parts the test needs and keep the fi
 
 To run only one recipe's tests: `pnpm test recipes/<folder>`.
 
+### Troubleshooting
+
+The first problems people hit on a live run, and the fix for each:
+
+- **`Could not resolve authentication method`**: `ANTHROPIC_API_KEY` is not set in this shell.
+  Export it, or put it in front of the command as above.
+- **`401 authentication_error`**: the key is wrong, revoked or has a stray space. Copy it again
+  from the Console.
+- **`404 not_found_error` naming a model**: your account cannot use the model in `CLAUDE_MODEL`
+  (or the default `MODEL`). Set `CLAUDE_MODEL` to a model id your account has.
+
 ## Layout
 
 ```
