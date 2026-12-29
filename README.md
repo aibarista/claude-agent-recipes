@@ -63,6 +63,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 044 | [Read a receipt photo as JSON](./recipes/044-receipt-photo/)                | Image in, totals checked         |
 | 046 | [Cache a growing conversation](./recipes/046-cache-chat/)                   | One breakpoint, moved each turn  |
 | 047 | [Measure how consistent an answer is](./recipes/047-answer-consistency/)    | Ask N times, share that agrees   |
+| 048 | [Let an agent keep notes](./recipes/048-memory-notes/)                      | Memory as save and read tools    |
 
 ### By topic
 
@@ -93,7 +94,8 @@ Each recipe is listed once, under the area it is mostly about.
   [041 Say "not in the documents" instead of guessing](./recipes/041-not-found/)
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
   [026 Ask the user a question](./recipes/026-ask-user/),
-  [040 Plan the steps, then run them](./recipes/040-plan-and-run/)
+  [040 Plan the steps, then run them](./recipes/040-plan-and-run/),
+  [048 Let an agent keep notes](./recipes/048-memory-notes/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
