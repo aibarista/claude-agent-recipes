@@ -62,6 +62,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 043 | [Classify many short texts in one request](./recipes/043-classify-many/)    | One request, every id checked    |
 | 044 | [Read a receipt photo as JSON](./recipes/044-receipt-photo/)                | Image in, totals checked         |
 | 046 | [Cache a growing conversation](./recipes/046-cache-chat/)                   | One breakpoint, moved each turn  |
+| 047 | [Measure how consistent an answer is](./recipes/047-answer-consistency/)    | Ask N times, share that agrees   |
 
 ### By topic
 
@@ -99,7 +100,8 @@ Each recipe is listed once, under the area it is mostly about.
   [046 Cache a growing conversation](./recipes/046-cache-chat/)
 - **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
   [022 Grade an answer](./recipes/022-grade-answer/),
-  [036 Compare two answers pairwise](./recipes/036-pairwise-compare/)
+  [036 Compare two answers pairwise](./recipes/036-pairwise-compare/),
+  [047 Measure how consistent an answer is](./recipes/047-answer-consistency/)
 - **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
