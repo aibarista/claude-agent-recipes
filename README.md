@@ -60,6 +60,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 041 | [Say "not in the documents"](./recipes/041-not-found/)                      | `NOT_FOUND` marker, no guess     |
 | 042 | [Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/) | All results in one user message  |
 | 043 | [Classify many short texts in one request](./recipes/043-classify-many/)    | One request, every id checked    |
+| 044 | [Read a receipt photo as JSON](./recipes/044-receipt-photo/)                | Image in, totals checked         |
 
 ### By topic
 
@@ -101,7 +102,8 @@ Each recipe is listed once, under the area it is mostly about.
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
   [031 Summarize in two steps](./recipes/031-two-step-summary/),
-  [039 Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/)
+  [039 Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/),
+  [044 Read a receipt photo as JSON](./recipes/044-receipt-photo/)
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
