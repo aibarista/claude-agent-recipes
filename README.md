@@ -67,6 +67,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 049 | [Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)    | Send thinking back unchanged     |
 | 050 | [Compare two system prompts](./recipes/050-compare-prompts/)                | Pass counts and disagreements    |
 | 051 | [Read the numbers from a chart image](./recipes/051-chart-numbers/)         | Bars checked, problems listed    |
+| 052 | [Return an image from a tool](./recipes/052-tool-image/)                    | Tool result is [image, text]     |
 
 ### By topic
 
@@ -84,7 +85,8 @@ Each recipe is listed once, under the area it is mostly about.
   [009 Failing tool](./recipes/009-failing-tool/), [010 Forced tool](./recipes/010-forced-tool/),
   [024 Use the tools of an MCP server](./recipes/024-mcp-tools/),
   [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/),
-  [049 Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)
+  [049 Keep thinking blocks across a tool call](./recipes/049-thinking-tools/),
+  [052 Return an image from a tool](./recipes/052-tool-image/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
   [012 Ticket classifier](./recipes/012-ticket-classifier/),
   [033 Retry invalid JSON](./recipes/033-json-retry/),
