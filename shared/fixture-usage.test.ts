@@ -77,6 +77,16 @@ describe("isMentioned", () => {
     expect(isMentioned("final.json", "fixture(`final`)")).toBe(true);
   });
 
+  it("matches calls made through fixtureLoader()", () => {
+    const source = [
+      "const fixture = fixtureLoader(import.meta.url);",
+      'const client = fakeClient([fixture("tool-call"), fixture("final")]);',
+    ].join("\n");
+    expect(unusedFixtures(["tool-call.json", "final.json", "old.json"], source)).toEqual([
+      "old.json",
+    ]);
+  });
+
   it("does not match the stem inside a longer name or as a bare word", () => {
     expect(isMentioned("final.json", 'fixture("capped-final")')).toBe(false);
     expect(isMentioned("final.json", "const final = 1;")).toBe(false);
