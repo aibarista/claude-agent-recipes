@@ -6,7 +6,7 @@ labels: recipe
 
 ## Goal
 
-What the recipe shows, in one sentence.
+The one idea the recipe shows, in one or two sentences.
 
 ## Acceptance criteria
 
