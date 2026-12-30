@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
 import type Anthropic from "@anthropic-ai/sdk";
 
@@ -7,6 +8,21 @@ import type { MessagesClient } from "./client.js";
 /** Load a saved API response (a fixture) from a JSON file. */
 export function loadFixture(url: URL): Anthropic.Message {
   return JSON.parse(readFileSync(url, "utf8")) as Anthropic.Message;
+}
+
+/**
+ * Returns a function that loads `fixtures/<name>.json` from the folder of the
+ * file at `baseUrl`. In a recipe test: `const fixture = fixtureLoader(import.meta.url);`
+ * then `fixture("answer")`. A missing fixture throws an error with its full path.
+ */
+export function fixtureLoader(baseUrl: string | URL): (name: string) => Anthropic.Message {
+  return (name) => {
+    const url = new URL(`./fixtures/${name}.json`, baseUrl);
+    if (!existsSync(url)) {
+      throw new Error(`fixtureLoader: no fixture "${name}" at ${fileURLToPath(url)}`);
+    }
+    return loadFixture(url);
+  };
 }
 
 /**
