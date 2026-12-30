@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_049_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Yes. At 11.7 NOK per euro, 250 EUR is about 2,925 NOK, so the 2,800 NOK jacket leaves you roughly 125 NOK to spare."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 641, "output_tokens": 44 }
+}
