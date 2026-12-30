@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_054_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "The user is Ada and is allergic" }],
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 142, "output_tokens": 8 }
+}

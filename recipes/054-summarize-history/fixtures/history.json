@@ -1,0 +1,19 @@
+[
+  { "role": "user", "content": "Hi, I'm Ada. I'm allergic to peanuts." },
+  {
+    "role": "assistant",
+    "content": "Nice to meet you, Ada. I'll keep the peanut allergy in mind."
+  },
+  { "role": "user", "content": "I'm going to Lisbon in May with a budget of 900 euros." },
+  {
+    "role": "assistant",
+    "content": "May is a lovely time for Lisbon, and 900 euros goes a long way."
+  },
+  { "role": "user", "content": "Which area should I stay in?" },
+  {
+    "role": "assistant",
+    "content": "Try Alfama for old streets and views, or Baixa to be central."
+  },
+  { "role": "user", "content": "I'll take Alfama. Any day trips?" },
+  { "role": "assistant", "content": "Sintra is 40 minutes by train and worth a full day." }
+]

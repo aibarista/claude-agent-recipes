@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_054_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "The user is Ada and is allergic to peanuts. She is going to Lisbon in May with a budget of 900 euros. She asked which area of Lisbon to stay in.\n"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 142, "output_tokens": 38 }
+}
