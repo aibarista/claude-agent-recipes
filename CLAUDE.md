@@ -48,6 +48,9 @@ recipes/NNN-short-slug/
 - Also add it to exactly one topic in the "By topic" list under the table (basics, tool use,
   structured output, RAG, agents, caching and cost, evals, documents and vision, errors and
   scale). Use a relative link to the folder, like `[033 Name](./recipes/033-slug/)`.
+  `pnpm test` fails (`shared/readme-topics.test.ts`) and names the folder or link when a recipe
+  is missing from that list, is listed twice, or a link points to no folder or is not in that
+  form.
 
 ## Git and PRs
 
