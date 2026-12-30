@@ -134,9 +134,11 @@ client comes from `createClient()` in `shared/client.ts`; tests pass a fake one 
 - **Fixtures.** Each recipe's `fixtures/` folder holds saved responses as JSON, hand-written in the
   real Messages API response shape (`id`, `type`, `role`, `model`, `content`, `stop_reason`,
   `usage`). Ids look like `msg_fixture_<NNN>_<n>`. `loadFixture()` reads one file into an
-  `Anthropic.Message`. `shared/fixtures.test.ts` checks every message fixture against that shape
-  (ids, `role`, `stop_reason`, `stop_sequence`, token counts), so a typo in one fails `pnpm test`
-  and names the file and the field.
+  `Anthropic.Message`; in a new test, `const fixture = fixtureLoader(import.meta.url);` gives a
+  `fixture("name")` that reads `fixtures/name.json` next to the test file and names the full
+  path when the file is missing. `shared/fixtures.test.ts` checks every message fixture against
+  that shape (ids, `role`, `stop_reason`, `stop_sequence`, token counts), so a typo in one fails
+  `pnpm test` and names the file and the field.
 - **`fakeClient`.** `fakeClient([first, second])` in `shared/fake-client.ts` returns the saved
   responses in order, one per `messages.create` call, and records every request in
   `client.requests`. If the recipe makes more calls than there are responses, it throws, so an
