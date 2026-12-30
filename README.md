@@ -66,6 +66,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 048 | [Let an agent keep notes](./recipes/048-memory-notes/)                      | Memory as save and read tools    |
 | 049 | [Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)    | Send thinking back unchanged     |
 | 050 | [Compare two system prompts](./recipes/050-compare-prompts/)                | Pass counts and disagreements    |
+| 051 | [Read the numbers from a chart image](./recipes/051-chart-numbers/)         | Bars checked, problems listed    |
 
 ### By topic
 
@@ -113,7 +114,8 @@ Each recipe is listed once, under the area it is mostly about.
   [027 Compare two images](./recipes/027-compare-images/),
   [031 Summarize in two steps](./recipes/031-two-step-summary/),
   [039 Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/),
-  [044 Read a receipt photo as JSON](./recipes/044-receipt-photo/)
+  [044 Read a receipt photo as JSON](./recipes/044-receipt-photo/),
+  [051 Read the numbers from a chart image](./recipes/051-chart-numbers/)
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
