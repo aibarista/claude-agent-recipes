@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_055_4",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": "I think this is billing." }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 165, "output_tokens": 8 }
+}

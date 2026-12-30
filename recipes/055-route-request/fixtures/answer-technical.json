@@ -1,0 +1,15 @@
+{
+  "id": "msg_fixture_055_6",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "1. Close the app and open it again as an administrator.\n2. If it still crashes, send me the full text of the error window."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 64, "output_tokens": 29 }
+}

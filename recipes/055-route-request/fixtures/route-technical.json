@@ -1,0 +1,10 @@
+{
+  "id": "msg_fixture_055_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [{ "type": "text", "text": " Technical\n" }],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 171, "output_tokens": 2 }
+}
