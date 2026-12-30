@@ -64,6 +64,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 046 | [Cache a growing conversation](./recipes/046-cache-chat/)                   | One breakpoint, moved each turn  |
 | 047 | [Measure how consistent an answer is](./recipes/047-answer-consistency/)    | Ask N times, share that agrees   |
 | 048 | [Let an agent keep notes](./recipes/048-memory-notes/)                      | Memory as save and read tools    |
+| 049 | [Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)    | Send thinking back unchanged     |
 
 ### By topic
 
@@ -80,7 +81,8 @@ Each recipe is listed once, under the area it is mostly about.
   [008 Several tools](./recipes/008-several-tools/),
   [009 Failing tool](./recipes/009-failing-tool/), [010 Forced tool](./recipes/010-forced-tool/),
   [024 Use the tools of an MCP server](./recipes/024-mcp-tools/),
-  [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/)
+  [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/),
+  [049 Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
   [012 Ticket classifier](./recipes/012-ticket-classifier/),
   [033 Retry invalid JSON](./recipes/033-json-retry/),
