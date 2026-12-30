@@ -68,6 +68,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 050 | [Compare two system prompts](./recipes/050-compare-prompts/)                | Pass counts and disagreements    |
 | 051 | [Read the numbers from a chart image](./recipes/051-chart-numbers/)         | Bars checked, problems listed    |
 | 052 | [Return an image from a tool](./recipes/052-tool-image/)                    | Tool result is [image, text]     |
+| 053 | [Reuse answers for repeated prompts](./recipes/053-response-cache/)         | Same request, one API call       |
 
 ### By topic
 
@@ -105,7 +106,8 @@ Each recipe is listed once, under the area it is mostly about.
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
-  [046 Cache a growing conversation](./recipes/046-cache-chat/)
+  [046 Cache a growing conversation](./recipes/046-cache-chat/),
+  [053 Reuse answers for repeated prompts](./recipes/053-response-cache/)
 - **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
   [022 Grade an answer](./recipes/022-grade-answer/),
   [036 Compare two answers pairwise](./recipes/036-pairwise-compare/),
