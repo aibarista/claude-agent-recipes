@@ -69,6 +69,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 051 | [Read the numbers from a chart image](./recipes/051-chart-numbers/)         | Bars checked, problems listed    |
 | 052 | [Return an image from a tool](./recipes/052-tool-image/)                    | Tool result is [image, text]     |
 | 053 | [Reuse answers for repeated prompts](./recipes/053-response-cache/)         | Same request, one API call       |
+| 054 | [Replace old chat turns with a summary](./recipes/054-summarize-history/)   | Keep early facts, fewer messages |
 
 ### By topic
 
@@ -78,6 +79,7 @@ Each recipe is listed once, under the area it is mostly about.
   [002 System prompt](./recipes/002-system-prompt/),
   [003 Multi-turn chat](./recipes/003-multi-turn-chat/),
   [035 Trim chat history to a token budget](./recipes/035-trim-history/),
+  [054 Replace old chat turns with a summary](./recipes/054-summarize-history/),
   [004 Handle max_tokens truncation](./recipes/004-max-tokens-truncation/),
   [029 Stop at a stop sequence](./recipes/029-stop-sequences/)
 - **Tool use:** [006 Weather tool](./recipes/006-weather-tool/),
