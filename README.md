@@ -65,6 +65,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 047 | [Measure how consistent an answer is](./recipes/047-answer-consistency/)    | Ask N times, share that agrees   |
 | 048 | [Let an agent keep notes](./recipes/048-memory-notes/)                      | Memory as save and read tools    |
 | 049 | [Keep thinking blocks across a tool call](./recipes/049-thinking-tools/)    | Send thinking back unchanged     |
+| 050 | [Compare two system prompts](./recipes/050-compare-prompts/)                | Pass counts and disagreements    |
 
 ### By topic
 
@@ -105,7 +106,8 @@ Each recipe is listed once, under the area it is mostly about.
 - **Evals:** [018 Eval harness](./recipes/018-eval-harness/),
   [022 Grade an answer](./recipes/022-grade-answer/),
   [036 Compare two answers pairwise](./recipes/036-pairwise-compare/),
-  [047 Measure how consistent an answer is](./recipes/047-answer-consistency/)
+  [047 Measure how consistent an answer is](./recipes/047-answer-consistency/),
+  [050 Compare two system prompts](./recipes/050-compare-prompts/)
 - **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
