@@ -71,6 +71,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 053 | [Reuse answers for repeated prompts](./recipes/053-response-cache/)         | Same request, one API call       |
 | 054 | [Replace old chat turns with a summary](./recipes/054-summarize-history/)   | Keep early facts, fewer messages |
 | 055 | [Route to the right specialist prompt](./recipes/055-route-request/)        | One-word route, `other` fallback |
+| 056 | [Page through search results](./recipes/056-paged-search/)                  | Cursor in, page limit stops it   |
 
 ### By topic
 
@@ -90,7 +91,8 @@ Each recipe is listed once, under the area it is mostly about.
   [024 Use the tools of an MCP server](./recipes/024-mcp-tools/),
   [042 Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/),
   [049 Keep thinking blocks across a tool call](./recipes/049-thinking-tools/),
-  [052 Return an image from a tool](./recipes/052-tool-image/)
+  [052 Return an image from a tool](./recipes/052-tool-image/),
+  [056 Page through search results](./recipes/056-paged-search/)
 - **Structured output:** [011 Invoice JSON](./recipes/011-invoice-json/),
   [012 Ticket classifier](./recipes/012-ticket-classifier/),
   [033 Retry invalid JSON](./recipes/033-json-retry/),
