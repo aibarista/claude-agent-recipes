@@ -1,0 +1,29 @@
+{
+  "id": "msg_fixture_056_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "There are more results. I'll get the next page."
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_056_2",
+      "name": "search_products",
+      "input": {
+        "query": "desk lamp",
+        "cursor": "3"
+      }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 560,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 52
+  }
+}
