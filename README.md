@@ -70,6 +70,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 052 | [Return an image from a tool](./recipes/052-tool-image/)                    | Tool result is [image, text]     |
 | 053 | [Reuse answers for repeated prompts](./recipes/053-response-cache/)         | Same request, one API call       |
 | 054 | [Replace old chat turns with a summary](./recipes/054-summarize-history/)   | Keep early facts, fewer messages |
+| 055 | [Route to the right specialist prompt](./recipes/055-route-request/)        | One-word route, `other` fallback |
 
 ### By topic
 
@@ -104,7 +105,8 @@ Each recipe is listed once, under the area it is mostly about.
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
   [026 Ask the user a question](./recipes/026-ask-user/),
   [040 Plan the steps, then run them](./recipes/040-plan-and-run/),
-  [048 Let an agent keep notes](./recipes/048-memory-notes/)
+  [048 Let an agent keep notes](./recipes/048-memory-notes/),
+  [055 Route to the right specialist prompt](./recipes/055-route-request/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
