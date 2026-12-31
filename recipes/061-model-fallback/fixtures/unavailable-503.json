@@ -1,0 +1,9 @@
+{
+  "status": 503,
+  "headers": { "request-id": "req_fixture_061_2" },
+  "body": {
+    "type": "error",
+    "error": { "type": "api_error", "message": "Service unavailable" },
+    "request_id": "req_fixture_061_2"
+  }
+}
