@@ -77,6 +77,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 059 | [Generate eval cases from a short spec](./recipes/059-generate-eval-cases/) | N cases asked, drops reported    |
 | 060 | [Treat retrieved text as data](./recipes/060-untrusted-documents/)          | Documents tagged, tags escaped   |
 | 061 | [Fall back to a second model](./recipes/061-model-fallback/)                | 529 or 503 only, one retry       |
+| 062 | [Stop a tool loop on a repeated call](./recipes/062-repeated-tool-call/)    | Warn once, then stop             |
 
 ### By topic
 
@@ -115,7 +116,8 @@ Each recipe is listed once, under the area it is mostly about.
   [040 Plan the steps, then run them](./recipes/040-plan-and-run/),
   [048 Let an agent keep notes](./recipes/048-memory-notes/),
   [055 Route to the right specialist prompt](./recipes/055-route-request/),
-  [057 Ask before running a risky tool](./recipes/057-approve-risky-tool/)
+  [057 Ask before running a risky tool](./recipes/057-approve-risky-tool/),
+  [062 Stop a tool loop when Claude repeats the same call](./recipes/062-repeated-tool-call/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
