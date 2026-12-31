@@ -76,6 +76,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 058 | [List what changed between two versions](./recipes/058-document-changes/)   | Quotes checked against each text |
 | 059 | [Generate eval cases from a short spec](./recipes/059-generate-eval-cases/) | N cases asked, drops reported    |
 | 060 | [Treat retrieved text as data](./recipes/060-untrusted-documents/)          | Documents tagged, tags escaped   |
+| 061 | [Fall back to a second model](./recipes/061-model-fallback/)                | 529 or 503 only, one retry       |
 
 ### By topic
 
@@ -138,7 +139,8 @@ Each recipe is listed once, under the area it is mostly about.
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
   [037 Handle a refusal stop reason](./recipes/037-refusal-stop-reason/),
-  [038 Log every call with a client wrapper](./recipes/038-call-log/)
+  [038 Log every call with a client wrapper](./recipes/038-call-log/),
+  [061 Fall back to a second model](./recipes/061-model-fallback/)
 
 ## How tests work
 
