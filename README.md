@@ -73,6 +73,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 055 | [Route to the right specialist prompt](./recipes/055-route-request/)        | One-word route, `other` fallback |
 | 056 | [Page through search results](./recipes/056-paged-search/)                  | Cursor in, page limit stops it   |
 | 057 | [Ask before running a risky tool](./recipes/057-approve-risky-tool/)        | Risky tools wait for a yes       |
+| 058 | [List what changed between two versions](./recipes/058-document-changes/)   | Quotes checked against each text |
 
 ### By topic
 
@@ -127,7 +128,8 @@ Each recipe is listed once, under the area it is mostly about.
   [031 Summarize in two steps](./recipes/031-two-step-summary/),
   [039 Extract a table from a PDF as CSV](./recipes/039-pdf-table-csv/),
   [044 Read a receipt photo as JSON](./recipes/044-receipt-photo/),
-  [051 Read the numbers from a chart image](./recipes/051-chart-numbers/)
+  [051 Read the numbers from a chart image](./recipes/051-chart-numbers/),
+  [058 List what changed between two versions of a document](./recipes/058-document-changes/)
 - **Errors and scale:** [020 Retry with backoff](./recipes/020-retry-backoff/),
   [025 Run many prompts at once](./recipes/025-concurrency-limit/),
   [032 Tell API errors apart](./recipes/032-api-errors/),
