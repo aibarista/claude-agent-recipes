@@ -25,6 +25,8 @@ recipes/NNN-short-slug/
 ```
 
 - Numbers are 3 digits, the next free number in order. Slugs are short and lowercase.
+  `pnpm test` fails (`shared/recipe-numbers.test.ts`) and names the folders when a folder under
+  `recipes/` is not named `NNN-slug` or two folders share a number.
 - Recipes import only from `../../shared/` and npm packages, never from another recipe.
 - Use `MODEL` from `shared/client.ts`; do not hard-code model names in recipes.
   `pnpm test` fails (`shared/recipe-rules.test.ts`) and names the file and the import or string
