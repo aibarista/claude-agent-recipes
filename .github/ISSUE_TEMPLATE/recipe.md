@@ -10,8 +10,8 @@ The one idea the recipe shows, in one or two sentences.
 
 ## Acceptance criteria
 
-- [ ] `recipes/NNN-slug/` (next free 3-digit number) with README.md, index.ts, index.test.ts,
-      fixtures/
+- [ ] `recipes/NNN-slug/` (next free 3-digit number, after every number in `main` and in open
+      PRs) with README.md, index.ts, index.test.ts, fixtures/
 - [ ] README title is `# NNN · Name`, then What it shows, Run it, Test it
 - [ ] `index.ts` is 50–150 lines of code, imports only from `../../shared/` and npm packages, and
       uses `MODEL` from `shared/client.ts`

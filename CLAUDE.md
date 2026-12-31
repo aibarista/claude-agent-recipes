@@ -25,6 +25,9 @@ recipes/NNN-short-slug/
 ```
 
 - Numbers are 3 digits, the next free number in order. Slugs are short and lowercase.
+  A number used by an open PR (a contributor's fork included) counts as taken, so pick the
+  number after the highest one in `main` and in every open PR, and do not fill gaps. Example:
+  `main` ends at 060 and an open PR adds `061-...`, so the next recipe is 062.
   `pnpm test` fails (`shared/recipe-numbers.test.ts`) and names the folders when a folder under
   `recipes/` is not named `NNN-slug` or two folders share a number.
 - Recipes import only from `../../shared/` and npm packages, never from another recipe.
