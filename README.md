@@ -75,6 +75,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 057 | [Ask before running a risky tool](./recipes/057-approve-risky-tool/)        | Risky tools wait for a yes       |
 | 058 | [List what changed between two versions](./recipes/058-document-changes/)   | Quotes checked against each text |
 | 059 | [Generate eval cases from a short spec](./recipes/059-generate-eval-cases/) | N cases asked, drops reported    |
+| 060 | [Treat retrieved text as data](./recipes/060-untrusted-documents/)          | Documents tagged, tags escaped   |
 
 ### By topic
 
@@ -106,7 +107,8 @@ Each recipe is listed once, under the area it is mostly about.
   [023 Citations from the API](./recipes/023-api-citations/),
   [030 Rewrite the question](./recipes/030-rewrite-query/),
   [034 Rerank chunks](./recipes/034-rerank-chunks/),
-  [041 Say "not in the documents" instead of guessing](./recipes/041-not-found/)
+  [041 Say "not in the documents" instead of guessing](./recipes/041-not-found/),
+  [060 Treat retrieved text as data, not instructions](./recipes/060-untrusted-documents/)
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
   [026 Ask the user a question](./recipes/026-ask-user/),
   [040 Plan the steps, then run them](./recipes/040-plan-and-run/),
