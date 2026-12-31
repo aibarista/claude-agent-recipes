@@ -1,0 +1,23 @@
+{
+  "id": "msg_fixture_057_2",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    { "type": "text", "text": "The order was delivered for $25. I'll refund the mug." },
+    {
+      "type": "tool_use",
+      "id": "toolu_fixture_057_2",
+      "name": "issue_refund",
+      "input": { "order_id": "A-1001", "amount": 25 }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 720,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 56
+  }
+}
