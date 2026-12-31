@@ -74,6 +74,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 056 | [Page through search results](./recipes/056-paged-search/)                  | Cursor in, page limit stops it   |
 | 057 | [Ask before running a risky tool](./recipes/057-approve-risky-tool/)        | Risky tools wait for a yes       |
 | 058 | [List what changed between two versions](./recipes/058-document-changes/)   | Quotes checked against each text |
+| 059 | [Generate eval cases from a short spec](./recipes/059-generate-eval-cases/) | N cases asked, drops reported    |
 
 ### By topic
 
@@ -121,7 +122,8 @@ Each recipe is listed once, under the area it is mostly about.
   [022 Grade an answer](./recipes/022-grade-answer/),
   [036 Compare two answers pairwise](./recipes/036-pairwise-compare/),
   [047 Measure how consistent an answer is](./recipes/047-answer-consistency/),
-  [050 Compare two system prompts](./recipes/050-compare-prompts/)
+  [050 Compare two system prompts](./recipes/050-compare-prompts/),
+  [059 Generate eval cases from a short spec](./recipes/059-generate-eval-cases/)
 - **Documents and vision:** [019 Ask questions about a PDF](./recipes/019-pdf-questions/),
   [021 Write alt text for an image](./recipes/021-image-alt-text/),
   [027 Compare two images](./recipes/027-compare-images/),
