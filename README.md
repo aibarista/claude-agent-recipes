@@ -79,6 +79,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 061 | [Fall back to a second model](./recipes/061-model-fallback/)                | 529 or 503 only, one retry       |
 | 062 | [Stop a tool loop on a repeated call](./recipes/062-repeated-tool-call/)    | Warn once, then stop             |
 | 063 | [Run many requests as one batch](./recipes/063-message-batches/)            | Results matched by `custom_id`   |
+| 064 | [Hand a subtask to a sub-agent](./recipes/064-delegate-subagent/)           | Own prompt, task only, no tools  |
 
 ### By topic
 
@@ -118,7 +119,8 @@ Each recipe is listed once, under the area it is mostly about.
   [048 Let an agent keep notes](./recipes/048-memory-notes/),
   [055 Route to the right specialist prompt](./recipes/055-route-request/),
   [057 Ask before running a risky tool](./recipes/057-approve-risky-tool/),
-  [062 Stop a tool loop when Claude repeats the same call](./recipes/062-repeated-tool-call/)
+  [062 Stop a tool loop when Claude repeats the same call](./recipes/062-repeated-tool-call/),
+  [064 Hand a subtask to a sub-agent](./recipes/064-delegate-subagent/)
 - **Caching and cost:** [005 Token usage and cost](./recipes/005-token-usage-cost/),
   [017 Prompt caching](./recipes/017-prompt-caching/),
   [028 Stop an agent at a cost budget](./recipes/028-cost-budget/),
