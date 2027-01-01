@@ -78,6 +78,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 060 | [Treat retrieved text as data](./recipes/060-untrusted-documents/)          | Documents tagged, tags escaped   |
 | 061 | [Fall back to a second model](./recipes/061-model-fallback/)                | 529 or 503 only, one retry       |
 | 062 | [Stop a tool loop on a repeated call](./recipes/062-repeated-tool-call/)    | Warn once, then stop             |
+| 063 | [Run many requests as one batch](./recipes/063-message-batches/)            | Results matched by `custom_id`   |
 
 ### By topic
 
@@ -142,7 +143,8 @@ Each recipe is listed once, under the area it is mostly about.
   [032 Tell API errors apart](./recipes/032-api-errors/),
   [037 Handle a refusal stop reason](./recipes/037-refusal-stop-reason/),
   [038 Log every call with a client wrapper](./recipes/038-call-log/),
-  [061 Fall back to a second model](./recipes/061-model-fallback/)
+  [061 Fall back to a second model](./recipes/061-model-fallback/),
+  [063 Run many requests with the Message Batches API](./recipes/063-message-batches/)
 
 ## How tests work
 
