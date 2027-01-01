@@ -1,0 +1,18 @@
+{
+  "id": "msg_fixture_045_1",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Collect your hold at the front desk."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 65,
+    "output_tokens": 9
+  }
+}

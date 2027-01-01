@@ -61,6 +61,7 @@ Tests use saved responses in each recipe's `fixtures/` folder, so they run witho
 | 042 | [Answer several tool calls in one turn](./recipes/042-parallel-tool-calls/) | All results in one user message  |
 | 043 | [Classify many short texts in one request](./recipes/043-classify-many/)    | One request, every id checked    |
 | 044 | [Read a receipt photo as JSON](./recipes/044-receipt-photo/)                | Image in, totals checked         |
+| 045 | [Reciprocal rank fusion](./recipes/045-reciprocal-rank-fusion/)             | Merge rankings, send top chunks  |
 | 046 | [Cache a growing conversation](./recipes/046-cache-chat/)                   | One breakpoint, moved each turn  |
 | 047 | [Measure how consistent an answer is](./recipes/047-answer-consistency/)    | Ask N times, share that agrees   |
 | 048 | [Let an agent keep notes](./recipes/048-memory-notes/)                      | Memory as save and read tools    |
@@ -111,6 +112,7 @@ Each recipe is listed once, under the area it is mostly about.
   [030 Rewrite the question](./recipes/030-rewrite-query/),
   [034 Rerank chunks](./recipes/034-rerank-chunks/),
   [041 Say "not in the documents" instead of guessing](./recipes/041-not-found/),
+  [045 Reciprocal rank fusion](./recipes/045-reciprocal-rank-fusion/),
   [060 Treat retrieved text as data, not instructions](./recipes/060-untrusted-documents/)
 - **Agents:** [016 Support agent](./recipes/016-support-agent/),
   [026 Ask the user a question](./recipes/026-ask-user/),
